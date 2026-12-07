@@ -240,3 +240,39 @@ thead { border-top: 1px solid var(--line); }
   h1, h2, h3 { break-after: avoid; }
   .record, .callout { break-inside: avoid; }
 }
+
+
+/* Research reading and bibliography, using the existing site palette. */
+.article-layout > * { min-width:0; }
+.align-right { text-align:right; }
+.align-center { text-align:center; }
+.align-left { text-align:left; }
+.topic-links, .paper-actions { display:flex; flex-wrap:wrap; gap:1rem 1.5rem; align-items:center; }
+.topic-links { padding-top:2rem; }
+.paper-actions { margin:1.5rem 0; font-size:.9375rem; }
+.research-topic { scroll-margin-top:2rem; margin-bottom:4rem; }
+.paper-record { grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 10rem; }
+.paper-record h3 { font-size:1.65rem; line-height:1.25; }
+.publication-entry { border-top:1px solid var(--line); padding:2.5rem 0; max-width:60rem; }
+.publication-entry:last-child { border-bottom:1px solid var(--line); }
+.publication-entry h2 { font-size:2rem; }
+.publication-entry .eyebrow { margin-bottom:.8rem; }
+.publication-entry p { color:var(--muted); }
+.publication-entry .publication-meta { font-size:.9375rem; }
+.paper-text { min-width:0; }
+.paper-text .table-wrap table { min-width:35rem; }
+.paper-text .table-wrap { max-width:100%; }
+.paper-text .callout h2 { font-size:1.6rem; margin-top:0; }
+.paper-citation { margin-top:3rem; padding-top:2rem; border-top:1px solid var(--line); }
+.paper-next { display:flex; flex-wrap:wrap; justify-content:space-between; gap:1.5rem; padding-bottom:3rem; }
+.paper-next a:last-child { max-width:35rem; }
+pre:focus-visible { outline:3px solid var(--focus); outline-offset:4px; }
+@media(max-width:48rem) { .paper-record { grid-template-columns:1fr; } .paper-actions { align-items:flex-start; } }
+@media print {
+  .paper-actions, .topic-links, .paper-next, .print-page { display:none !important; }
+  .paper-text { max-width:none; }
+  .paper-text .table-wrap { overflow:visible; }
+  .paper-text .table-wrap table { min-width:0; font-size:9pt; }
+  pre { white-space:pre-wrap; }
+  .paper-text tr { break-inside:avoid; }
+}

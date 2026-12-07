@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="light dark" name="color-scheme"/>
+<title>A persistence filter that passes independent random walks — Eshaan Kumar</title>
+<meta content="All 2,000 independent random walks passed a persistence filter when its estimator was applied to log-price levels." name="description"/>
+<meta content="index, follow" name="robots"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<meta content="default-src 'none'; script-src 'self' 'sha256-n325LKTtSD+SQP+iREJnVmcJNp1vBiJBJJQ5Xccbtq4='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
+<link href="https://k23eshaan-art.github.io/quant-research/research/hurst-filter-null-test/" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Eshaan Kumar" property="og:site_name"/>
+<meta content="A persistence filter that passes independent random walks — Eshaan Kumar" property="og:title"/>
+<meta content="All 2,000 independent random walks passed a persistence filter when its estimator was applied to log-price levels." property="og:description"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/research/hurst-filter-null-test/" property="og:url"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/assets/social-card.png" property="og:image"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Eshaan Kumar — Research, software and financial technology" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="A persistence filter that passes independent random walks — Eshaan Kumar" name="twitter:title"/>
+<meta content="All 2,000 independent random walks passed a persistence filter when its estimator was applied to log-price levels." name="twitter:description"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/assets/social-card.png" name="twitter:image"/>
+<meta content="#f8faf9" media="(prefers-color-scheme: light)" name="theme-color"/>
+<meta content="#101b22" media="(prefers-color-scheme: dark)" name="theme-color"/>
+<link href="/quant-research/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<script src="/quant-research/assets/theme.js"></script>
+<link href="/quant-research/assets/styles.css" rel="stylesheet"/>
+<script defer="" src="/quant-research/assets/site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://k23eshaan-art.github.io/quant-research/#person","name":"Eshaan Kumar","url":"https://k23eshaan-art.github.io/quant-research/","description":"Independent quantitative researcher, software developer and fintech co-founder.","jobTitle":["Independent quantitative researcher","Software developer","Fintech co-founder"],"sameAs":["https://github.com/k23eshaan-art","https://www.linkedin.com/in/eshaankumar"]},{"@type":"WebSite","@id":"https://k23eshaan-art.github.io/quant-research/#website","url":"https://k23eshaan-art.github.io/quant-research/","name":"Eshaan Kumar — Research & Software"},{"@type":"WebPage","@id":"https://k23eshaan-art.github.io/quant-research/research/hurst-filter-null-test/#page","url":"https://k23eshaan-art.github.io/quant-research/research/hurst-filter-null-test/","name":"A persistence filter that passes independent random walks — Eshaan Kumar","description":"All 2,000 independent random walks passed a persistence filter when its estimator was applied to log-price levels.","inLanguage":"en","isPartOf":{"@id":"https://k23eshaan-art.github.io/quant-research/#website"},"about":{"@id":"https://k23eshaan-art.github.io/quant-research/#person"},"mainEntity":{"@id":"https://k23eshaan-art.github.io/quant-research/research/hurst-filter-null-test/#article"}},{"@type":"ScholarlyArticle","@id":"https://k23eshaan-art.github.io/quant-research/research/hurst-filter-null-test/#article","headline":"A persistence filter that passes independent random walks","name":"A persistence filter that passes independent random walks","url":"https://k23eshaan-art.github.io/quant-research/research/hurst-filter-null-test/","author":{"@id":"https://k23eshaan-art.github.io/quant-research/#person"},"inLanguage":"en","genre":"Simulation study","description":"All 2,000 independent random walks passed a persistence filter when its estimator was applied to log-price levels.","isAccessibleForFree":true,"isBasedOn":"https://github.com/k23eshaan-art/quant-research/blob/08c3496599e74c1e56a642a4b50b332f41a59806492fd5c03c3a10a8a7a06b22/papers/hurst-filter-null-test.md","datePublished":"2026-12-02"}]}</script>
+<meta content="A persistence filter that passes independent random walks" name="citation_title"/><meta content="Eshaan Kumar" name="citation_author"/><meta content="2026/12" name="citation_publication_date"/><meta content="Independent research" name="citation_technical_report_institution"/><meta content="https://k23eshaan-art.github.io/quant-research/research/hurst-filter-null-test/" name="citation_abstract_html_url"/></head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="header-inner">
+<a aria-label="Eshaan Kumar, home" class="wordmark" href="/quant-research/"><span aria-hidden="true" class="monogram">ek<span>.</span></span><span class="wordmark-name">Eshaan Kumar<span>Research &amp; software</span></span></a>
+<button aria-controls="site-nav" aria-expanded="false" class="menu-toggle" hidden="" type="button">Menu <span aria-hidden="true">+</span></button>
+<nav aria-label="Primary" class="main-nav" id="site-nav"><a href="/quant-research/biography/">Biography</a><a aria-current="page" href="/quant-research/research/">Research</a><a href="/quant-research/publications/">Publications</a><a href="/quant-research/software/">Software</a><a href="/quant-research/credentials/">Credentials</a><a href="/quant-research/notes/">Notes</a></nav>
+<button aria-label="Switch color theme" aria-pressed="false" class="theme-toggle" hidden="" type="button"><svg aria-hidden="true" height="18" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" fill="none" r="7" stroke="currentColor" stroke-width="1.5"></circle><path d="M12 5a7 7 0 0 1 0 14Z" fill="currentColor"></path></svg><span class="theme-label">Theme</span></button>
+</div>
+</header>
+<main id="main" tabindex="-1"><div class="container"><header class="page-heading"><nav aria-label="Breadcrumb"><ol class="breadcrumbs"><li><a href="/quant-research/">Home</a></li><li><a href="/quant-research/research/">Research</a></li><li aria-current="page">A persistence filter that passes independent random walks</li></ol></nav><span class="eyebrow">Simulation study</span><h1>A persistence filter that passes independent random walks</h1><p class="lead">All 2,000 independent random walks passed a persistence filter when its estimator was applied to log-price levels.</p></header><div class="paper-actions"><a class="button" download="" href="/quant-research/papers/hurst-filter-null-test.md">Download Markdown</a><a download="" href="/quant-research/citations/hurst-filter-null-test.bib">Download BibTeX</a><a href="https://github.com/k23eshaan-art/quant-research/blob/08c3496599e74c1e56a642a4b50b332f41a59806492fd5c03c3a10a8a7a06b22/papers/hurst-filter-null-test.md" rel="external noopener noreferrer">View source on GitHub</a><button class="text-button print-page" hidden="" type="button">Print / save PDF</button></div><div class="page-body article-layout"><article class="prose paper-text"><h2 id="abstract">Abstract</h2>
+<p>A trading filter accepts a 500-tick window when its estimated Hurst exponent exceeds 0.55. In a seeded experiment, all 2,000 independent Gaussian random walks passed when the estimator was applied to log-price levels, as specified by the engine. The median estimate was 0.964. The experiment isolates an interaction between the input series, estimator and threshold. The next increment in each simulated path is independent by construction.</p>
+<h2 id="experiment">Experiment</h2>
+<p>Draw a 2,000-by-500 array of independent standard normal increments using NumPy’s default random generator with seed 20261202. Within each row, cumulatively sum the increments to form a log-price path. Also retain the original increments for a paired control. Apply the following procedure separately to each input.</p>
+<ol>
+<li>Divide each 500-observation row into nonoverlapping chunks of lengths 4, 8, 16, 32 and 64 in separate passes. Discard the incomplete final chunk at each scale.</li>
+<li>Within each chunk, subtract its sample mean and cumulatively sum the centered values. Divide the range of that cumulative series by the standard deviation of the original chunk calculated with divisor equal to chunk length.</li>
+<li>Average these ratios across chunks of the same length. Regress the logarithm of the five averages on the logarithm of their respective lengths with an intercept. The fitted slope is the statistic tested against 0.55.</li>
+</ol>
+<h2 id="results">Results</h2>
+<div aria-label="Research results table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Input to the same estimator</th>
+<th class="align-right" scope="col">Median slope</th>
+<th class="align-right" scope="col">Central 95% of simulated slopes</th>
+<th class="align-right" scope="col">Fraction above 0.55</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cumulative log-price levels</td>
+<td class="align-right">0.964</td>
+<td class="align-right">0.923–0.994</td>
+<td class="align-right">100.0%</td>
+</tr>
+<tr>
+<td>Independent increments</td>
+<td class="align-right">0.608</td>
+<td class="align-right">0.546–0.665</td>
+<td class="align-right">96.2%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The interval is the empirical range between the 2.5th and 97.5th percentiles across simulations. It describes path variation. It is not an interval estimate of an economic parameter. Switching to increments reduces the slope, yet the original cutoff still accepts nearly all paths in this finite-sample design.</p>
+<h2 id="why-the-historical-engine-can-report-wins">Why the historical engine can report wins</h2>
+<p>The backtest maps the slope H to an assumed win probability of 0.5 + 1.5(H − 0.5) and compares it with a uniform random number. Above H = 5/6 the expression exceeds one, so the simulated win is certain. At the median level-path estimate of 0.964, the expression is approximately 1.196. A win produced this way supplies no observation of the subsequent price change.</p>
+<p>A test of the trading hypothesis would record the signal at the final tick of each window, then value a predeclared position using later bid/ask observations. Calibration of a cutoff belongs in a separate development sample. This experiment makes a narrower, reproducible finding about this estimator at these scales and this cutoff. Other estimators, horizons and input processes require their own null distributions.</p>
+<section aria-labelledby="source-status" class="callout"><h2 id="source-status">Source and publication status</h2><p>Author-posted simulation study. The text is reproduced from the public research repository. It has not undergone journal peer review; historical simulations and controlled experiments are identified in the paper. Underlying private data and archived ledgers are not distributed here.</p></section><section aria-labelledby="cite-paper" class="paper-citation"><h2 id="cite-paper">Cite this paper</h2><p>Kumar, Eshaan. (2026). A persistence filter that passes independent random walks. Independent working paper.</p><a download="" href="/quant-research/citations/hurst-filter-null-test.bib">Download this citation as BibTeX</a></section></article><aside class="sidebar"><h2>In this paper</h2><nav aria-label="Paper sections"><a href="#abstract">Abstract</a><a href="#experiment">Experiment</a><a href="#results">Results</a><a href="#why-the-historical-engine-can-report-wins">Why the historical engine can report wins</a><a href="#source-status">Source and status</a><a href="#cite-paper">Citation</a></nav><dl class="fact-list"><div><dt>Author</dt><dd>Eshaan Kumar</dd></div><div><dt>Date</dt><dd>2 December 2026</dd></div><div><dt>Research area</dt><dd>Statistical validation</dd></div><div><dt>Publication status</dt><dd>Independent working paper</dd></div></dl><a href="/quant-research/publications/">All nine papers</a></aside></div><nav aria-label="More research" class="paper-next"><a href="/quant-research/research/">Back to research</a><a href="/quant-research/research/eurusd-model-abstention/">Next paper: Forecast accuracy and abstention in an EUR/USD trading model</a></nav></div></main>
+<footer class="site-footer">
+<div class="footer-top"><div><a class="footer-name" href="/quant-research/">Eshaan Kumar<span class="accent">.</span></a><p>Independent inquiry.<br/>Research, software &amp; financial technology.</p></div><nav aria-label="Footer"><a href="/quant-research/biography/">Biography</a><a href="/quant-research/credentials/">Credentials</a><a href="/quant-research/timeline/">Timeline</a><a href="/quant-research/editorial-policy/">Sources &amp; editorial policy</a></nav><div class="footer-profiles"><span class="eyebrow">Elsewhere</span><a href="https://github.com/k23eshaan-art" rel="external noopener noreferrer">GitHub <span class="external-label">external</span></a><a href="https://www.linkedin.com/in/eshaankumar" rel="external noopener noreferrer">LinkedIn <span class="external-label">external</span></a><button class="text-button system-theme" hidden="" type="button">Use system theme</button></div></div>
+<div class="footer-bottom"><span>A personal research website. Source status accompanies each record.</span><a href="#main">Back to content</a></div>
+</footer>
+</body>
+</html>
+

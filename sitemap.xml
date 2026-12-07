@@ -1,2 +1,25 @@
-<?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://k23eshaan-art.github.io/quant-research/</loc></url><url><loc>https://k23eshaan-art.github.io/quant-research/biography/</loc></url><url><loc>https://k23eshaan-art.github.io/quant-research/credentials/</loc></url><url><loc>https://k23eshaan-art.github.io/quant-research/editorial-policy/</loc></url><url><loc>https://k23eshaan-art.github.io/quant-research/notes/</loc></url><url><loc>https://k23eshaan-art.github.io/quant-research/notes/evidence-before-inference/</loc></url><url><loc>https://k23eshaan-art.github.io/quant-research/notes/validation-checklist/</loc></url><url><loc>https://k23eshaan-art.github.io/quant-research/projects/plainforth/</loc></url><url><loc>https://k23eshaan-art.github.io/quant-research/projects/quant-research/</loc></url><url><loc>https://k23eshaan-art.github.io/quant-research/publications/</loc></url><url><loc>https://k23eshaan-art.github.io/quant-research/research/</loc></url><url><loc>https://k23eshaan-art.github.io/quant-research/software/</loc></url><url><loc>https://k23eshaan-art.github.io/quant-research/timeline/</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://k23eshaan-art.github.io/quant-research/biography/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/credentials/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/editorial-policy/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/notes/evidence-before-inference/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/notes/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/notes/validation-checklist/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/projects/plainforth/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/projects/quant-research/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/publications/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/research/defensive-etf-momentum/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/research/eurusd-model-abstention/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/research/fx-triangular-quote-audit/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/research/hurst-filter-null-test/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/research/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/research/propauto-evaluation-clock/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/research/quantum-block-bootstrap-coverage/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/research/rolling-fx-hedge/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/research/spx-options-activity-us100/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/research/ustec-opening-reversal/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/software/</loc></url>
+  <url><loc>https://k23eshaan-art.github.io/quant-research/timeline/</loc></url>
+</urlset>

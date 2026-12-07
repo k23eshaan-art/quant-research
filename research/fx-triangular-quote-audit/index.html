@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="light dark" name="color-scheme"/>
+<title>How often do positive FX triangle margins survive quote-quality checks? — Eshaan Kumar</title>
+<meta content="Only six positive direction-observations survived a strictly positive spread requirement on every leg in eight sampled demo-feed hours." name="description"/>
+<meta content="index, follow" name="robots"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<meta content="default-src 'none'; script-src 'self' 'sha256-R3nFDLJ0NylEVk2nVU63xk8ltLhlkF53lIOIe3XZ58c='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
+<link href="https://k23eshaan-art.github.io/quant-research/research/fx-triangular-quote-audit/" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Eshaan Kumar" property="og:site_name"/>
+<meta content="How often do positive FX triangle margins survive quote-quality checks? — Eshaan Kumar" property="og:title"/>
+<meta content="Only six positive direction-observations survived a strictly positive spread requirement on every leg in eight sampled demo-feed hours." property="og:description"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/research/fx-triangular-quote-audit/" property="og:url"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/assets/social-card.png" property="og:image"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Eshaan Kumar — Research, software and financial technology" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="How often do positive FX triangle margins survive quote-quality checks? — Eshaan Kumar" name="twitter:title"/>
+<meta content="Only six positive direction-observations survived a strictly positive spread requirement on every leg in eight sampled demo-feed hours." name="twitter:description"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/assets/social-card.png" name="twitter:image"/>
+<meta content="#f8faf9" media="(prefers-color-scheme: light)" name="theme-color"/>
+<meta content="#101b22" media="(prefers-color-scheme: dark)" name="theme-color"/>
+<link href="/quant-research/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<script src="/quant-research/assets/theme.js"></script>
+<link href="/quant-research/assets/styles.css" rel="stylesheet"/>
+<script defer="" src="/quant-research/assets/site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://k23eshaan-art.github.io/quant-research/#person","name":"Eshaan Kumar","url":"https://k23eshaan-art.github.io/quant-research/","description":"Independent quantitative researcher, software developer and fintech co-founder.","jobTitle":["Independent quantitative researcher","Software developer","Fintech co-founder"],"sameAs":["https://github.com/k23eshaan-art","https://www.linkedin.com/in/eshaankumar"]},{"@type":"WebSite","@id":"https://k23eshaan-art.github.io/quant-research/#website","url":"https://k23eshaan-art.github.io/quant-research/","name":"Eshaan Kumar — Research & Software"},{"@type":"WebPage","@id":"https://k23eshaan-art.github.io/quant-research/research/fx-triangular-quote-audit/#page","url":"https://k23eshaan-art.github.io/quant-research/research/fx-triangular-quote-audit/","name":"How often do positive FX triangle margins survive quote-quality checks? — Eshaan Kumar","description":"Only six positive direction-observations survived a strictly positive spread requirement on every leg in eight sampled demo-feed hours.","inLanguage":"en","isPartOf":{"@id":"https://k23eshaan-art.github.io/quant-research/#website"},"about":{"@id":"https://k23eshaan-art.github.io/quant-research/#person"},"mainEntity":{"@id":"https://k23eshaan-art.github.io/quant-research/research/fx-triangular-quote-audit/#article"}},{"@type":"ScholarlyArticle","@id":"https://k23eshaan-art.github.io/quant-research/research/fx-triangular-quote-audit/#article","headline":"How often do positive FX triangle margins survive quote-quality checks?","name":"How often do positive FX triangle margins survive quote-quality checks?","url":"https://k23eshaan-art.github.io/quant-research/research/fx-triangular-quote-audit/","author":{"@id":"https://k23eshaan-art.github.io/quant-research/#person"},"inLanguage":"en","genre":"Research note","description":"Only six positive direction-observations survived a strictly positive spread requirement on every leg in eight sampled demo-feed hours.","isAccessibleForFree":true,"isBasedOn":"https://github.com/k23eshaan-art/quant-research/blob/08c3496599e74c1e56a642a4b50b332f41a59806492fd5c03c3a10a8a7a06b22/papers/fx-triangular-quote-audit.md","datePublished":"2026-12-02"}]}</script>
+<meta content="How often do positive FX triangle margins survive quote-quality checks?" name="citation_title"/><meta content="Eshaan Kumar" name="citation_author"/><meta content="2026/12" name="citation_publication_date"/><meta content="Independent research" name="citation_technical_report_institution"/><meta content="https://k23eshaan-art.github.io/quant-research/research/fx-triangular-quote-audit/" name="citation_abstract_html_url"/></head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="header-inner">
+<a aria-label="Eshaan Kumar, home" class="wordmark" href="/quant-research/"><span aria-hidden="true" class="monogram">ek<span>.</span></span><span class="wordmark-name">Eshaan Kumar<span>Research &amp; software</span></span></a>
+<button aria-controls="site-nav" aria-expanded="false" class="menu-toggle" hidden="" type="button">Menu <span aria-hidden="true">+</span></button>
+<nav aria-label="Primary" class="main-nav" id="site-nav"><a href="/quant-research/biography/">Biography</a><a aria-current="page" href="/quant-research/research/">Research</a><a href="/quant-research/publications/">Publications</a><a href="/quant-research/software/">Software</a><a href="/quant-research/credentials/">Credentials</a><a href="/quant-research/notes/">Notes</a></nav>
+<button aria-label="Switch color theme" aria-pressed="false" class="theme-toggle" hidden="" type="button"><svg aria-hidden="true" height="18" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" fill="none" r="7" stroke="currentColor" stroke-width="1.5"></circle><path d="M12 5a7 7 0 0 1 0 14Z" fill="currentColor"></path></svg><span class="theme-label">Theme</span></button>
+</div>
+</header>
+<main id="main" tabindex="-1"><div class="container"><header class="page-heading"><nav aria-label="Breadcrumb"><ol class="breadcrumbs"><li><a href="/quant-research/">Home</a></li><li><a href="/quant-research/research/">Research</a></li><li aria-current="page">How often do positive FX triangle margins survive quote-quality checks?</li></ol></nav><span class="eyebrow">Research note</span><h1>How often do positive FX triangle margins survive quote-quality checks?</h1><p class="lead">Only six positive direction-observations survived a strictly positive spread requirement on every leg in eight sampled demo-feed hours.</p></header><div class="paper-actions"><a class="button" download="" href="/quant-research/papers/fx-triangular-quote-audit.md">Download Markdown</a><a download="" href="/quant-research/citations/fx-triangular-quote-audit.bib">Download BibTeX</a><a href="https://github.com/k23eshaan-art/quant-research/blob/08c3496599e74c1e56a642a4b50b332f41a59806492fd5c03c3a10a8a7a06b22/papers/fx-triangular-quote-audit.md" rel="external noopener noreferrer">View source on GitHub</a><button class="text-button print-page" hidden="" type="button">Print / save PDF</button></div><div class="page-body article-layout"><article class="prose paper-text"><h2 id="abstract">Abstract</h2>
+<p>Eight sampled hours from a single MT5 demo feed contained 178,616 distinct event labels across EUR/USD, GBP/USD and EUR/GBP. Of these, 587 passed the archived quote-quality screen. Recomputing both currency cycles from the stored bid and ask arrays yielded 103 positive direction-observations. A zero-width spread occurred on at least one leg in 97 of them. Six positive observations survived a strictly positive spread requirement on every leg. The largest screened quoted gain before this additional requirement was 0.609 basis points. This is a descriptive result about these eight hours. The data contain no three-leg execution outcomes.</p>
+<h2 id="question-and-sample">Question and sample</h2>
+<p>How sensitive is a count of apparent arbitrage opportunities to cross-symbol timing and spread quality? The source is the BossArbResearch Mission 9 training sample of eight one-hour windows and 184,060 retained quote ticks. An event label is a timestamp at which at least one leg updates. Each reconstructed state carries the latest available values. The sample includes 178,602 valid three-leg states. The inherited screen applies a maximum 10 ms difference between latest tick labels, a maximum age of 100 ms across the six quote sides, and the archived validity and ambiguity criteria. These times use feed labels. Source-to-receiver clock error was unresolved.</p>
+<h2 id="currency-arithmetic">Currency arithmetic</h2>
+<p>Write A for EUR/USD, B for GBP/USD and C for EUR/GBP. The two quoted round-trip gross factors starting with one EUR are</p>
+<ol>
+<li>EUR → USD → GBP → EUR gives bid(A) / [ask(B) × ask(C)].</li>
+<li>EUR → GBP → USD → EUR gives bid(C) × bid(B) / ask(A).</li>
+</ol>
+<p>For each direction the quoted margin is 10,000 times the gross factor minus 10,000, in basis points. Each conversion already crosses the recorded spread. Commissions, size, rejects, inventory on partial fills and slippage would enter separately.</p>
+<h2 id="results">Results</h2>
+<div aria-label="Research results table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Observation</th>
+<th class="align-right" scope="col">EUR → USD first</th>
+<th class="align-right" scope="col">EUR → GBP first</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Positive margins among screened states</td>
+<td class="align-right">63</td>
+<td class="align-right">40</td>
+</tr>
+<tr>
+<td>Positive margins with a strictly positive spread on all three legs</td>
+<td class="align-right">2</td>
+<td class="align-right">4</td>
+</tr>
+<tr>
+<td>Maximum screened quoted margin, basis points</td>
+<td class="align-right">0.608812</td>
+<td class="align-right">0.258952</td>
+</tr>
+</tbody>
+</table></div>
+<p>The screen retained 0.329% of all event labels. A locked quote means the displayed bid equals the ask on a leg. Locked quotes account for 94.2% of positive direction-observations. This sensitivity check does not assign a cause to those quotes. The archived analysis groups positive observations into 90 dependent bursts. The longest screen-eligible burst lasted 90 ms. Neither burst counts nor adjacent observations establish independent trading opportunities.</p>
+<h2 id="reproduction-and-limits">Reproduction and limits</h2>
+<p>The December review loaded the eight three_leg_states NPZ files. For every row selected by the stored source_screen mask, it recomputed both factors from the three bid/ask pairs in stored order A, B, C. The largest absolute difference from stored route margins was below 0.000000000003 basis points. The review also recounted zero-width spreads directly from the quotes. This check begins at the reconstructed states and relies on the archived event-ordering and screen logic. An independent tick-to-state implementation would test that earlier stage.</p>
+<p>These eight sampled hours do not estimate a market-wide frequency. A demo quote supplies no verified executable size, simultaneous fills or transferable spot balances. A prospective extension would freeze the screen, capture independent receipt times and clock uncertainty, and separately identify the contract and fee mechanics needed to translate each quoted factor into an executable payoff.</p>
+<p>Ito, Yamada, Takayasu and Takayasu study execution risk using firm platform quotes. Their work provides an economic comparison for interpreting a demo-feed observation. <a href="https://www.nber.org/papers/w26706" rel="external noopener noreferrer">Execution Risk and Arbitrage Opportunities in the Foreign Exchange Markets</a></p>
+<section aria-labelledby="source-status" class="callout"><h2 id="source-status">Source and publication status</h2><p>Author-posted research note. The text is reproduced from the public research repository. It has not undergone journal peer review; historical simulations and controlled experiments are identified in the paper. Underlying private data and archived ledgers are not distributed here.</p></section><section aria-labelledby="cite-paper" class="paper-citation"><h2 id="cite-paper">Cite this paper</h2><p>Kumar, Eshaan. (2026). How often do positive FX triangle margins survive quote-quality checks?. Independent working paper.</p><a download="" href="/quant-research/citations/fx-triangular-quote-audit.bib">Download this citation as BibTeX</a></section></article><aside class="sidebar"><h2>In this paper</h2><nav aria-label="Paper sections"><a href="#abstract">Abstract</a><a href="#question-and-sample">Question and sample</a><a href="#currency-arithmetic">Currency arithmetic</a><a href="#results">Results</a><a href="#reproduction-and-limits">Reproduction and limits</a><a href="#source-status">Source and status</a><a href="#cite-paper">Citation</a></nav><dl class="fact-list"><div><dt>Author</dt><dd>Eshaan Kumar</dd></div><div><dt>Date</dt><dd>2 December 2026</dd></div><div><dt>Research area</dt><dd>FX microstructure</dd></div><div><dt>Publication status</dt><dd>Independent working paper</dd></div></dl><a href="/quant-research/publications/">All nine papers</a></aside></div><nav aria-label="More research" class="paper-next"><a href="/quant-research/research/">Back to research</a><a href="/quant-research/research/rolling-fx-hedge/">Next paper: When refitting a currency hedge creates apparent convergence</a></nav></div></main>
+<footer class="site-footer">
+<div class="footer-top"><div><a class="footer-name" href="/quant-research/">Eshaan Kumar<span class="accent">.</span></a><p>Independent inquiry.<br/>Research, software &amp; financial technology.</p></div><nav aria-label="Footer"><a href="/quant-research/biography/">Biography</a><a href="/quant-research/credentials/">Credentials</a><a href="/quant-research/timeline/">Timeline</a><a href="/quant-research/editorial-policy/">Sources &amp; editorial policy</a></nav><div class="footer-profiles"><span class="eyebrow">Elsewhere</span><a href="https://github.com/k23eshaan-art" rel="external noopener noreferrer">GitHub <span class="external-label">external</span></a><a href="https://www.linkedin.com/in/eshaankumar" rel="external noopener noreferrer">LinkedIn <span class="external-label">external</span></a><button class="text-button system-theme" hidden="" type="button">Use system theme</button></div></div>
+<div class="footer-bottom"><span>A personal research website. Source status accompanies each record.</span><a href="#main">Back to content</a></div>
+</footer>
+</body>
+</html>
+

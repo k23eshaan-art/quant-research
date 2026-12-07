@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="light dark" name="color-scheme"/>
+<title>Does SPX options activity improve a US100 trading model? — Eshaan Kumar</title>
+<meta content="SPX options features reduced a simulated net loss, but a single fortnight accounted for more than the aggregate improvement." name="description"/>
+<meta content="index, follow" name="robots"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<meta content="default-src 'none'; script-src 'self' 'sha256-oE3qU7M9U/SfaPvmZjrSiYEQmSn36teBaQUlQSJOCqs='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
+<link href="https://k23eshaan-art.github.io/quant-research/research/spx-options-activity-us100/" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Eshaan Kumar" property="og:site_name"/>
+<meta content="Does SPX options activity improve a US100 trading model? — Eshaan Kumar" property="og:title"/>
+<meta content="SPX options features reduced a simulated net loss, but a single fortnight accounted for more than the aggregate improvement." property="og:description"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/research/spx-options-activity-us100/" property="og:url"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/assets/social-card.png" property="og:image"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Eshaan Kumar — Research, software and financial technology" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Does SPX options activity improve a US100 trading model? — Eshaan Kumar" name="twitter:title"/>
+<meta content="SPX options features reduced a simulated net loss, but a single fortnight accounted for more than the aggregate improvement." name="twitter:description"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/assets/social-card.png" name="twitter:image"/>
+<meta content="#f8faf9" media="(prefers-color-scheme: light)" name="theme-color"/>
+<meta content="#101b22" media="(prefers-color-scheme: dark)" name="theme-color"/>
+<link href="/quant-research/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<script src="/quant-research/assets/theme.js"></script>
+<link href="/quant-research/assets/styles.css" rel="stylesheet"/>
+<script defer="" src="/quant-research/assets/site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://k23eshaan-art.github.io/quant-research/#person","name":"Eshaan Kumar","url":"https://k23eshaan-art.github.io/quant-research/","description":"Independent quantitative researcher, software developer and fintech co-founder.","jobTitle":["Independent quantitative researcher","Software developer","Fintech co-founder"],"sameAs":["https://github.com/k23eshaan-art","https://www.linkedin.com/in/eshaankumar"]},{"@type":"WebSite","@id":"https://k23eshaan-art.github.io/quant-research/#website","url":"https://k23eshaan-art.github.io/quant-research/","name":"Eshaan Kumar — Research & Software"},{"@type":"WebPage","@id":"https://k23eshaan-art.github.io/quant-research/research/spx-options-activity-us100/#page","url":"https://k23eshaan-art.github.io/quant-research/research/spx-options-activity-us100/","name":"Does SPX options activity improve a US100 trading model? — Eshaan Kumar","description":"SPX options features reduced a simulated net loss, but a single fortnight accounted for more than the aggregate improvement.","inLanguage":"en","isPartOf":{"@id":"https://k23eshaan-art.github.io/quant-research/#website"},"about":{"@id":"https://k23eshaan-art.github.io/quant-research/#person"},"mainEntity":{"@id":"https://k23eshaan-art.github.io/quant-research/research/spx-options-activity-us100/#article"}},{"@type":"ScholarlyArticle","@id":"https://k23eshaan-art.github.io/quant-research/research/spx-options-activity-us100/#article","headline":"Does SPX options activity improve a US100 trading model?","name":"Does SPX options activity improve a US100 trading model?","url":"https://k23eshaan-art.github.io/quant-research/research/spx-options-activity-us100/","author":{"@id":"https://k23eshaan-art.github.io/quant-research/#person"},"inLanguage":"en","genre":"Historical development study","description":"SPX options features reduced a simulated net loss, but a single fortnight accounted for more than the aggregate improvement.","isAccessibleForFree":true,"isBasedOn":"https://github.com/k23eshaan-art/quant-research/blob/08c3496599e74c1e56a642a4b50b332f41a59806492fd5c03c3a10a8a7a06b22/papers/spx-options-activity-us100.md","datePublished":"2026-12-02"}]}</script>
+<meta content="Does SPX options activity improve a US100 trading model?" name="citation_title"/><meta content="Eshaan Kumar" name="citation_author"/><meta content="2026/12" name="citation_publication_date"/><meta content="Independent research" name="citation_technical_report_institution"/><meta content="https://k23eshaan-art.github.io/quant-research/research/spx-options-activity-us100/" name="citation_abstract_html_url"/></head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="header-inner">
+<a aria-label="Eshaan Kumar, home" class="wordmark" href="/quant-research/"><span aria-hidden="true" class="monogram">ek<span>.</span></span><span class="wordmark-name">Eshaan Kumar<span>Research &amp; software</span></span></a>
+<button aria-controls="site-nav" aria-expanded="false" class="menu-toggle" hidden="" type="button">Menu <span aria-hidden="true">+</span></button>
+<nav aria-label="Primary" class="main-nav" id="site-nav"><a href="/quant-research/biography/">Biography</a><a aria-current="page" href="/quant-research/research/">Research</a><a href="/quant-research/publications/">Publications</a><a href="/quant-research/software/">Software</a><a href="/quant-research/credentials/">Credentials</a><a href="/quant-research/notes/">Notes</a></nav>
+<button aria-label="Switch color theme" aria-pressed="false" class="theme-toggle" hidden="" type="button"><svg aria-hidden="true" height="18" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" fill="none" r="7" stroke="currentColor" stroke-width="1.5"></circle><path d="M12 5a7 7 0 0 1 0 14Z" fill="currentColor"></path></svg><span class="theme-label">Theme</span></button>
+</div>
+</header>
+<main id="main" tabindex="-1"><div class="container"><header class="page-heading"><nav aria-label="Breadcrumb"><ol class="breadcrumbs"><li><a href="/quant-research/">Home</a></li><li><a href="/quant-research/research/">Research</a></li><li aria-current="page">Does SPX options activity improve a US100 trading model?</li></ol></nav><span class="eyebrow">Historical development study</span><h1>Does SPX options activity improve a US100 trading model?</h1><p class="lead">SPX options features reduced a simulated net loss, but a single fortnight accounted for more than the aggregate improvement.</p></header><div class="paper-actions"><a class="button" download="" href="/quant-research/papers/spx-options-activity-us100.md">Download Markdown</a><a download="" href="/quant-research/citations/spx-options-activity-us100.bib">Download BibTeX</a><a href="https://github.com/k23eshaan-art/quant-research/blob/08c3496599e74c1e56a642a4b50b332f41a59806492fd5c03c3a10a8a7a06b22/papers/spx-options-activity-us100.md" rel="external noopener noreferrer">View source on GitHub</a><button class="text-button print-page" hidden="" type="button">Print / save PDF</button></div><div class="page-body article-layout"><article class="prose paper-text"><p>Adding four SPX options-activity features to a US100 price model improved simulated net performance by 354.73 index points across 15 rolling test periods. One period, 2–15 April 2025, contributed 442.27 points of that improvement. Across the other 14 periods the augmented model trailed the price-only model by 87.54 points. Both models lost points after modeled costs over the full evaluation.</p>
+<h2 id="comparison-design">Comparison design</h2>
+<p>The experiment uses January–September 2025 historical development data. Evaluation runs from 4 March through 30 September. Each fold trains on 40 earlier eligible sessions and tests on the next ten, with a shorter final fold. All three models are evaluated on the same 46,743 eligible one-minute decision timestamps. The historical folds had already been used for development.</p>
+<p>The price-only model estimates separate long and short payoffs from seven inputs covering returns, realized volatility, average true range relative to price, relative volume and position within the bar range. The augmented LightGBM model adds one-minute put share, five-minute volume-weighted put share, options activity and the deviation of activity from its trailing 15-minute average. Only the augmented models were newly fitted. The saved price-only and training-fold mean forecasts were reused. The trading threshold, labels, risk rules and cost assumptions were held fixed.</p>
+<p>The options calculations use completed minutes. Across the archived decision ledger, each decision timestamp equals its signal bar’s start plus one minute and every scheduled entry is later. Historical feed arrival times are unavailable. The replay therefore assumes that a completed options bar could be used at minute end. Delayed delivery could change the result.</p>
+<h2 id="simulated-trading-outcomes">Simulated trading outcomes</h2>
+<div aria-label="Research results table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Model</th>
+<th class="align-right" scope="col">Trades</th>
+<th class="align-right" scope="col">Gross points</th>
+<th class="align-right" scope="col">Modeled costs</th>
+<th class="align-right" scope="col">Net points</th>
+<th class="align-right" scope="col">Maximum closed-trade drawdown, points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Training-fold mean</td>
+<td class="align-right">0</td>
+<td class="align-right">0.00</td>
+<td class="align-right">0.00</td>
+<td class="align-right">0.00</td>
+<td class="align-right">0.00</td>
+</tr>
+<tr>
+<td>US100 price only</td>
+<td class="align-right">315</td>
+<td class="align-right">215.43</td>
+<td class="align-right">630.00</td>
+<td class="align-right">−414.57</td>
+<td class="align-right">446.52</td>
+</tr>
+<tr>
+<td>US100 price plus SPX</td>
+<td class="align-right">394</td>
+<td class="align-right">728.16</td>
+<td class="align-right">788.00</td>
+<td class="align-right">−59.84</td>
+<td class="align-right">583.71</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each model follows its own sequence of eligible trades after making forecasts at matched timestamps. The augmented model traded 79 more times. Its 512.73-point gross improvement incurred 158 additional points of cost at two points per round trip. The resulting 354.73-point improvement came with a deeper closed-trade drawdown. The mean baseline took no positions under the same threshold.</p>
+<h2 id="forecast-accuracy-and-concentration">Forecast accuracy and concentration</h2>
+<p>Mean squared error measures the squared distance between predicted and realized gross payoff in the experiment’s risk units. Lower values indicate better forecasts.</p>
+<div aria-label="Research results table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Direction</th>
+<th class="align-right" scope="col">Training-fold mean</th>
+<th class="align-right" scope="col">Price only</th>
+<th class="align-right" scope="col">Price plus SPX</th>
+<th class="align-right" scope="col">Folds favoring SPX over price only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Long</td>
+<td class="align-right">1.841442</td>
+<td class="align-right">1.849749</td>
+<td class="align-right">1.849659</td>
+<td class="align-right">8 of 15</td>
+</tr>
+<tr>
+<td>Short</td>
+<td class="align-right">1.894856</td>
+<td class="align-right">1.904699</td>
+<td class="align-right">1.905595</td>
+<td class="align-right">5 of 15</td>
+</tr>
+</tbody>
+</table></div>
+<p>The options features yielded a small improvement on long forecasts and a deterioration on shorts. The training-fold mean had the lowest pooled error in both directions. Forecast accuracy covers every eligible timestamp, while trading outcomes depend on which forecasts clear the threshold and which positions can be taken.</p>
+<p>In the April fold the price-only model earned 8.34 net points and the augmented model earned 450.61. Removing that fold reverses the sign of the aggregate difference. This retrospective exclusion measures concentration. It supplies no rule for predicting when options activity will be useful.</p>
+<h2 id="verification-and-interpretation">Verification and interpretation</h2>
+<p>For this publication, net points were summed from the archived decision rows independently for all three models in every fold and reconciled to the saved fold results. This verifies the accounting from recorded decisions onward. It does not independently reconstruct the vendor feed or the simulated intrabar fills. The net figures are index points under an OHLCV replay, not realized account returns.</p>
+<p>The evidence supports a modest conclusion. SPX options activity changed which trades the model selected and reduced the historical net loss, but the improvement depended on one fortnight and did not consistently improve forecast accuracy. A prospective test would freeze the features and thresholds, timestamp actual data receipt, and evaluate the net difference over previously unseen sessions.</p>
+<section aria-labelledby="source-status" class="callout"><h2 id="source-status">Source and publication status</h2><p>Author-posted historical development study. The text is reproduced from the public research repository. It has not undergone journal peer review; historical simulations and controlled experiments are identified in the paper. Underlying private data and archived ledgers are not distributed here.</p></section><section aria-labelledby="cite-paper" class="paper-citation"><h2 id="cite-paper">Cite this paper</h2><p>Kumar, Eshaan. (2026). Does SPX options activity improve a US100 trading model?. Independent working paper.</p><a download="" href="/quant-research/citations/spx-options-activity-us100.bib">Download this citation as BibTeX</a></section></article><aside class="sidebar"><h2>In this paper</h2><nav aria-label="Paper sections"><a href="#comparison-design">Comparison design</a><a href="#simulated-trading-outcomes">Simulated trading outcomes</a><a href="#forecast-accuracy-and-concentration">Forecast accuracy and concentration</a><a href="#verification-and-interpretation">Verification and interpretation</a><a href="#source-status">Source and status</a><a href="#cite-paper">Citation</a></nav><dl class="fact-list"><div><dt>Author</dt><dd>Eshaan Kumar</dd></div><div><dt>Date</dt><dd>2 December 2026</dd></div><div><dt>Research area</dt><dd>Intraday research</dd></div><div><dt>Publication status</dt><dd>Independent working paper</dd></div></dl><a href="/quant-research/publications/">All nine papers</a></aside></div><nav aria-label="More research" class="paper-next"><a href="/quant-research/research/">Back to research</a><a href="/quant-research/research/propauto-evaluation-clock/">Next paper: How long is a 43,200-bar evaluation?</a></nav></div></main>
+<footer class="site-footer">
+<div class="footer-top"><div><a class="footer-name" href="/quant-research/">Eshaan Kumar<span class="accent">.</span></a><p>Independent inquiry.<br/>Research, software &amp; financial technology.</p></div><nav aria-label="Footer"><a href="/quant-research/biography/">Biography</a><a href="/quant-research/credentials/">Credentials</a><a href="/quant-research/timeline/">Timeline</a><a href="/quant-research/editorial-policy/">Sources &amp; editorial policy</a></nav><div class="footer-profiles"><span class="eyebrow">Elsewhere</span><a href="https://github.com/k23eshaan-art" rel="external noopener noreferrer">GitHub <span class="external-label">external</span></a><a href="https://www.linkedin.com/in/eshaankumar" rel="external noopener noreferrer">LinkedIn <span class="external-label">external</span></a><button class="text-button system-theme" hidden="" type="button">Use system theme</button></div></div>
+<div class="footer-bottom"><span>A personal research website. Source status accompanies each record.</span><a href="#main">Back to content</a></div>
+</footer>
+</body>
+</html>
+

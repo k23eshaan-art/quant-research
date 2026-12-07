@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="light dark" name="color-scheme"/>
+<title>Forecast accuracy and abstention in an EUR/USD trading model — Eshaan Kumar</title>
+<meta content="Small holdout probability-score improvements coexisted with zero trades under the frozen EUR/USD policy." name="description"/>
+<meta content="index, follow" name="robots"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<meta content="default-src 'none'; script-src 'self' 'sha256-wXMoMISAd8FmVc4RJ9Rf8rGnsEW3/9XReWRvAAE9TZg='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
+<link href="https://k23eshaan-art.github.io/quant-research/research/eurusd-model-abstention/" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Eshaan Kumar" property="og:site_name"/>
+<meta content="Forecast accuracy and abstention in an EUR/USD trading model — Eshaan Kumar" property="og:title"/>
+<meta content="Small holdout probability-score improvements coexisted with zero trades under the frozen EUR/USD policy." property="og:description"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/research/eurusd-model-abstention/" property="og:url"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/assets/social-card.png" property="og:image"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Eshaan Kumar — Research, software and financial technology" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Forecast accuracy and abstention in an EUR/USD trading model — Eshaan Kumar" name="twitter:title"/>
+<meta content="Small holdout probability-score improvements coexisted with zero trades under the frozen EUR/USD policy." name="twitter:description"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/assets/social-card.png" name="twitter:image"/>
+<meta content="#f8faf9" media="(prefers-color-scheme: light)" name="theme-color"/>
+<meta content="#101b22" media="(prefers-color-scheme: dark)" name="theme-color"/>
+<link href="/quant-research/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<script src="/quant-research/assets/theme.js"></script>
+<link href="/quant-research/assets/styles.css" rel="stylesheet"/>
+<script defer="" src="/quant-research/assets/site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://k23eshaan-art.github.io/quant-research/#person","name":"Eshaan Kumar","url":"https://k23eshaan-art.github.io/quant-research/","description":"Independent quantitative researcher, software developer and fintech co-founder.","jobTitle":["Independent quantitative researcher","Software developer","Fintech co-founder"],"sameAs":["https://github.com/k23eshaan-art","https://www.linkedin.com/in/eshaankumar"]},{"@type":"WebSite","@id":"https://k23eshaan-art.github.io/quant-research/#website","url":"https://k23eshaan-art.github.io/quant-research/","name":"Eshaan Kumar — Research & Software"},{"@type":"WebPage","@id":"https://k23eshaan-art.github.io/quant-research/research/eurusd-model-abstention/#page","url":"https://k23eshaan-art.github.io/quant-research/research/eurusd-model-abstention/","name":"Forecast accuracy and abstention in an EUR/USD trading model — Eshaan Kumar","description":"Small holdout probability-score improvements coexisted with zero trades under the frozen EUR/USD policy.","inLanguage":"en","isPartOf":{"@id":"https://k23eshaan-art.github.io/quant-research/#website"},"about":{"@id":"https://k23eshaan-art.github.io/quant-research/#person"},"mainEntity":{"@id":"https://k23eshaan-art.github.io/quant-research/research/eurusd-model-abstention/#article"}},{"@type":"ScholarlyArticle","@id":"https://k23eshaan-art.github.io/quant-research/research/eurusd-model-abstention/#article","headline":"Forecast accuracy and abstention in an EUR/USD trading model","name":"Forecast accuracy and abstention in an EUR/USD trading model","url":"https://k23eshaan-art.github.io/quant-research/research/eurusd-model-abstention/","author":{"@id":"https://k23eshaan-art.github.io/quant-research/#person"},"inLanguage":"en","genre":"Negative-results study","description":"Small holdout probability-score improvements coexisted with zero trades under the frozen EUR/USD policy.","isAccessibleForFree":true,"isBasedOn":"https://github.com/k23eshaan-art/quant-research/blob/08c3496599e74c1e56a642a4b50b332f41a59806492fd5c03c3a10a8a7a06b22/papers/eurusd-model-abstention.md","datePublished":"2026-12-02"}]}</script>
+<meta content="Forecast accuracy and abstention in an EUR/USD trading model" name="citation_title"/><meta content="Eshaan Kumar" name="citation_author"/><meta content="2026/12" name="citation_publication_date"/><meta content="Independent research" name="citation_technical_report_institution"/><meta content="https://k23eshaan-art.github.io/quant-research/research/eurusd-model-abstention/" name="citation_abstract_html_url"/></head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="header-inner">
+<a aria-label="Eshaan Kumar, home" class="wordmark" href="/quant-research/"><span aria-hidden="true" class="monogram">ek<span>.</span></span><span class="wordmark-name">Eshaan Kumar<span>Research &amp; software</span></span></a>
+<button aria-controls="site-nav" aria-expanded="false" class="menu-toggle" hidden="" type="button">Menu <span aria-hidden="true">+</span></button>
+<nav aria-label="Primary" class="main-nav" id="site-nav"><a href="/quant-research/biography/">Biography</a><a aria-current="page" href="/quant-research/research/">Research</a><a href="/quant-research/publications/">Publications</a><a href="/quant-research/software/">Software</a><a href="/quant-research/credentials/">Credentials</a><a href="/quant-research/notes/">Notes</a></nav>
+<button aria-label="Switch color theme" aria-pressed="false" class="theme-toggle" hidden="" type="button"><svg aria-hidden="true" height="18" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" fill="none" r="7" stroke="currentColor" stroke-width="1.5"></circle><path d="M12 5a7 7 0 0 1 0 14Z" fill="currentColor"></path></svg><span class="theme-label">Theme</span></button>
+</div>
+</header>
+<main id="main" tabindex="-1"><div class="container"><header class="page-heading"><nav aria-label="Breadcrumb"><ol class="breadcrumbs"><li><a href="/quant-research/">Home</a></li><li><a href="/quant-research/research/">Research</a></li><li aria-current="page">Forecast accuracy and abstention in an EUR/USD trading model</li></ol></nav><span class="eyebrow">Negative-results study</span><h1>Forecast accuracy and abstention in an EUR/USD trading model</h1><p class="lead">Small holdout probability-score improvements coexisted with zero trades under the frozen EUR/USD policy.</p></header><div class="paper-actions"><a class="button" download="" href="/quant-research/papers/eurusd-model-abstention.md">Download Markdown</a><a download="" href="/quant-research/citations/eurusd-model-abstention.bib">Download BibTeX</a><a href="https://github.com/k23eshaan-art/quant-research/blob/08c3496599e74c1e56a642a4b50b332f41a59806492fd5c03c3a10a8a7a06b22/papers/eurusd-model-abstention.md" rel="external noopener noreferrer">View source on GitHub</a><button class="text-button print-page" hidden="" type="button">Print / save PDF</button></div><div class="page-body article-layout"><article class="prose paper-text"><h2 id="abstract">Abstract</h2>
+<p>A calibrated directional classifier generated small improvements over constant-probability forecasts on a five-minute EUR/USD holdout. Its frozen trading policy opened zero positions in all three spread scenarios. This study asks how a model can slightly improve a probability score while furnishing too little evidence to trade. The zero-trade result leaves realized trade expectancy unidentified.</p>
+<h2 id="data-and-design">Data and design</h2>
+<p>The MT5 demo capture contains 30,000 completed bars from 22 June through 13 November 2026. The first 20,000 bars were divided chronologically into estimation (10,000), calibration (3,000), model selection (2,000), policy evidence (2,000) and an internal test (3,000). The remaining 10,000 form an external historical holdout. Labels crossing partition boundaries were purged. Features included filtered regime probabilities and one-step conditional volatility forecasts. Each direction received a calibrated probability of a profitable outcome under its label and cost definition.</p>
+<p>Stored spreads were zero on 29,025 of 30,000 bars. Five quote windows from a single date yielded median and 90th-percentile tick spreads of one and two points. This motivates sensitivity tests while leaving historical spread variation incompletely measured.</p>
+<h2 id="holdout-results">Holdout results</h2>
+<p>The Brier score is the mean squared difference between a probability forecast and the observed binary outcome. The control forecasts a constant probability fixed from calibration. Each direction had 9,975 resolved labels in the one-point sensitivity case.</p>
+<div aria-label="Research results table" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">One-point spread case</th>
+<th class="align-right" scope="col">Model Brier</th>
+<th class="align-right" scope="col">Constant baseline</th>
+<th class="align-right" scope="col">Relative improvement, from unrounded scores</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Long</td>
+<td class="align-right">0.234153</td>
+<td class="align-right">0.234168</td>
+<td class="align-right">0.0066%</td>
+</tr>
+<tr>
+<td>Short</td>
+<td class="align-right">0.243163</td>
+<td class="align-right">0.244072</td>
+<td class="align-right">0.3723%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Across all 9,999 evaluated decision bars in that case, both directions fell below the policy’s probability and expectancy thresholds. The cost-to-risk cap also rejected both directions on 4,965 bars. Multiple rejection reasons can apply to the same bar. The original and two tick-informed cost simulations each ended with zero trades.</p>
+<h2 id="interpretation">Interpretation</h2>
+<p>A probability score counts every resolved label. A trading policy acts only where the expected payoff and admission conditions justify taking a position. A small average scoring gain can coexist with complete abstention. The simulated balance remained flat, so trade win rate and average trade return have no denominator. Abstention alone cannot establish that every rejected trade would have lost.</p>
+<p>The figures are taken from the frozen QUANTUM+ Phase 2 report and its holdout tables. The study did not refit the classifiers for this publication. A follow-up should compare paired score differences using time blocks and evaluate any revised admission rule on a new period. Lowering thresholds on this holdout would convert it into development data.</p>
+<section aria-labelledby="source-status" class="callout"><h2 id="source-status">Source and publication status</h2><p>Author-posted negative-results study. The text is reproduced from the public research repository. It has not undergone journal peer review; historical simulations and controlled experiments are identified in the paper. Underlying private data and archived ledgers are not distributed here.</p></section><section aria-labelledby="cite-paper" class="paper-citation"><h2 id="cite-paper">Cite this paper</h2><p>Kumar, Eshaan. (2026). Forecast accuracy and abstention in an EUR/USD trading model. Independent working paper.</p><a download="" href="/quant-research/citations/eurusd-model-abstention.bib">Download this citation as BibTeX</a></section></article><aside class="sidebar"><h2>In this paper</h2><nav aria-label="Paper sections"><a href="#abstract">Abstract</a><a href="#data-and-design">Data and design</a><a href="#holdout-results">Holdout results</a><a href="#interpretation">Interpretation</a><a href="#source-status">Source and status</a><a href="#cite-paper">Citation</a></nav><dl class="fact-list"><div><dt>Author</dt><dd>Eshaan Kumar</dd></div><div><dt>Date</dt><dd>2 December 2026</dd></div><div><dt>Research area</dt><dd>Statistical validation</dd></div><div><dt>Publication status</dt><dd>Independent working paper</dd></div></dl><a href="/quant-research/publications/">All nine papers</a></aside></div><nav aria-label="More research" class="paper-next"><a href="/quant-research/research/">Back to research</a><a href="/quant-research/research/ustec-opening-reversal/">Next paper: An opening reversal that failed to replicate in USTEC</a></nav></div></main>
+<footer class="site-footer">
+<div class="footer-top"><div><a class="footer-name" href="/quant-research/">Eshaan Kumar<span class="accent">.</span></a><p>Independent inquiry.<br/>Research, software &amp; financial technology.</p></div><nav aria-label="Footer"><a href="/quant-research/biography/">Biography</a><a href="/quant-research/credentials/">Credentials</a><a href="/quant-research/timeline/">Timeline</a><a href="/quant-research/editorial-policy/">Sources &amp; editorial policy</a></nav><div class="footer-profiles"><span class="eyebrow">Elsewhere</span><a href="https://github.com/k23eshaan-art" rel="external noopener noreferrer">GitHub <span class="external-label">external</span></a><a href="https://www.linkedin.com/in/eshaankumar" rel="external noopener noreferrer">LinkedIn <span class="external-label">external</span></a><button class="text-button system-theme" hidden="" type="button">Use system theme</button></div></div>
+<div class="footer-bottom"><span>A personal research website. Source status accompanies each record.</span><a href="#main">Back to content</a></div>
+</footer>
+</body>
+</html>
+

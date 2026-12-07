@@ -1,52 +1,59 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <title>plainforth — Project Record | Eshaan Kumar</title>
-  <meta name="description" content="The plainforth repository reference supplied for Eshaan Kumar&#x27;s profile. Purpose, implementation, license and project history are awaiting review.">
-  <meta name="robots" content="index, follow">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-qmwk7e2tTB8rubbQyqhEE7N8nzS5Ehno3ijiQEiLlNk='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <link rel="canonical" href="https://k23eshaan-art.github.io/quant-research/projects/plainforth/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Eshaan Kumar">
-  <meta property="og:title" content="plainforth — Project Record | Eshaan Kumar">
-  <meta property="og:description" content="The plainforth repository reference supplied for Eshaan Kumar&#x27;s profile. Purpose, implementation, license and project history are awaiting review.">
-  <meta property="og:url" content="https://k23eshaan-art.github.io/quant-research/projects/plainforth/">
-  <meta property="og:image" content="https://k23eshaan-art.github.io/quant-research/assets/social-card.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Eshaan Kumar — Research, software and financial technology">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="plainforth — Project Record | Eshaan Kumar">
-  <meta name="twitter:description" content="The plainforth repository reference supplied for Eshaan Kumar&#x27;s profile. Purpose, implementation, license and project history are awaiting review.">
-  <meta name="twitter:image" content="https://k23eshaan-art.github.io/quant-research/assets/social-card.png">
-  <meta name="theme-color" content="#f8faf9" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#101b22" media="(prefers-color-scheme: dark)">
-  <link rel="icon" href="/quant-research/assets/favicon.svg" type="image/svg+xml">
-  <script src="/quant-research/assets/theme.js"></script>
-  <link rel="stylesheet" href="/quant-research/assets/styles.css">
-  <script src="/quant-research/assets/site.js" defer></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://k23eshaan-art.github.io/quant-research/#person","name":"Eshaan Kumar","url":"https://k23eshaan-art.github.io/quant-research/","description":"Independent quantitative researcher, software developer and fintech co-founder.","jobTitle":["Independent quantitative researcher","Software developer","Fintech co-founder"],"sameAs":["https://github.com/k23eshaan-art","https://www.linkedin.com/in/eshaankumar"]},{"@type":"WebSite","@id":"https://k23eshaan-art.github.io/quant-research/#website","url":"https://k23eshaan-art.github.io/quant-research/","name":"Eshaan Kumar — Research & Software"},{"@type":"ItemPage","@id":"https://k23eshaan-art.github.io/quant-research/projects/plainforth/#page","url":"https://k23eshaan-art.github.io/quant-research/projects/plainforth/","name":"plainforth — Project Record | Eshaan Kumar","description":"The plainforth repository reference supplied for Eshaan Kumar's profile. Purpose, implementation, license and project history are awaiting review.","inLanguage":"en","isPartOf":{"@id":"https://k23eshaan-art.github.io/quant-research/#website"},"mainEntity":{"@type":"CreativeWork","name":"plainforth","url":"https://github.com/k23eshaan-art/plainforth","description":"Owner-supplied repository reference; contents not independently reviewed."}}]}</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="light dark" name="color-scheme"/>
+<title>PlainForth — English-friendly Forth interpreter — Eshaan Kumar</title>
+<meta content="A small compiler and interpreter that lets plain English phrases and traditional Forth words share the same stack-based bytecode." name="description"/>
+<meta content="index, follow" name="robots"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<meta content="default-src 'none'; script-src 'self' 'sha256-GWRJ5NrvjIzgSB6z9EDAe0VWWmbiPOjy8v4QNHE/MG8='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
+<link href="https://k23eshaan-art.github.io/quant-research/projects/plainforth/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Eshaan Kumar" property="og:site_name"/>
+<meta content="PlainForth — English-friendly Forth interpreter — Eshaan Kumar" property="og:title"/>
+<meta content="A small compiler and interpreter that lets plain English phrases and traditional Forth words share the same stack-based bytecode." property="og:description"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/projects/plainforth/" property="og:url"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/assets/social-card.png" property="og:image"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Eshaan Kumar — Research, software and financial technology" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="PlainForth — English-friendly Forth interpreter — Eshaan Kumar" name="twitter:title"/>
+<meta content="A small compiler and interpreter that lets plain English phrases and traditional Forth words share the same stack-based bytecode." name="twitter:description"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/assets/social-card.png" name="twitter:image"/>
+<meta content="#f8faf9" media="(prefers-color-scheme: light)" name="theme-color"/>
+<meta content="#101b22" media="(prefers-color-scheme: dark)" name="theme-color"/>
+<link href="/quant-research/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<script src="/quant-research/assets/theme.js"></script>
+<link href="/quant-research/assets/styles.css" rel="stylesheet"/>
+<script defer="" src="/quant-research/assets/site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://k23eshaan-art.github.io/quant-research/#person","name":"Eshaan Kumar","url":"https://k23eshaan-art.github.io/quant-research/","description":"Independent quantitative researcher, software developer and fintech co-founder.","jobTitle":["Independent quantitative researcher","Software developer","Fintech co-founder"],"sameAs":["https://github.com/k23eshaan-art","https://www.linkedin.com/in/eshaankumar"]},{"@type":"WebSite","@id":"https://k23eshaan-art.github.io/quant-research/#website","url":"https://k23eshaan-art.github.io/quant-research/","name":"Eshaan Kumar — Research & Software"},{"@type":"CollectionPage","@id":"https://k23eshaan-art.github.io/quant-research/projects/plainforth/#page","url":"https://k23eshaan-art.github.io/quant-research/projects/plainforth/","name":"PlainForth — English-friendly Forth interpreter — Eshaan Kumar","description":"A small compiler and interpreter that lets plain English phrases and traditional Forth words share the same stack-based bytecode.","inLanguage":"en","isPartOf":{"@id":"https://k23eshaan-art.github.io/quant-research/#website"},"about":{"@id":"https://k23eshaan-art.github.io/quant-research/#person"}}]}</script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="wordmark" href="/quant-research/" aria-label="Eshaan Kumar, home"><span class="monogram" aria-hidden="true">ek<span>.</span></span><span class="wordmark-name">Eshaan Kumar<span>Research &amp; software</span></span></a>
-      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu <span aria-hidden="true">+</span></button>
-      <nav class="main-nav" id="site-nav" aria-label="Primary"><a href="/quant-research/biography/">Biography</a><a href="/quant-research/research/">Research</a><a href="/quant-research/publications/">Publications</a><a href="/quant-research/software/" class="section-current">Software</a><a href="/quant-research/credentials/">Credentials</a><a href="/quant-research/notes/">Notes</a></nav>
-      <button class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 5a7 7 0 0 1 0 14Z" fill="currentColor"/></svg><span class="theme-label">Theme</span></button>
-    </div>
-  </header>
-  <main id="main" tabindex="-1"><div class="container"><header class="page-heading"><nav aria-label="Breadcrumb"><ol class="breadcrumbs"><li><a href="/quant-research/">Home</a></li><li><a href="/quant-research/software/">Software</a></li><li aria-current="page">plainforth</li></ol></nav><span class="eyebrow">Software · Project record</span><h1>plainforth<span class="accent">.</span></h1><p class="lead">An owner-supplied repository reference. Technical details and project history are awaiting source review.</p><div class="hero-links"><a class="button" href="https://github.com/k23eshaan-art/plainforth" rel="external noopener noreferrer">View repository <span class="external-label">external</span></a><a class="inline-link" href="/quant-research/software/">Software directory</a></div></header><div class="page-body article-layout"><article class="prose"><h2 id="overview">Project overview</h2><p>The public URL <a href="https://github.com/k23eshaan-art/plainforth" rel="external noopener noreferrer">github.com/k23eshaan-art/plainforth</a> was supplied for this professional website. Its contents and current availability were not inspected.</p><p>No product description, company relationship, authorship history or deployment status is inferred from its name.</p><dl class="project-facts"><div><dt>Record type</dt><dd>Repository reference</dd></div><div><dt>Source</dt><dd>Owner-supplied URL</dd></div><div><dt>Review state</dt><dd>Details pending</dd></div></dl><h2 id="review">Documentation awaiting review</h2><div class="table-wrap"><table><caption>Unverified project fields</caption><thead><tr><th scope="col">Field</th><th scope="col">Current status</th></tr></thead><tbody><tr><th scope="row">Purpose &amp; capabilities</th><td>Pending review</td></tr><tr><th scope="row">Languages &amp; architecture</th><td>Pending review</td></tr><tr><th scope="row">License &amp; reuse conditions</th><td>Pending review</td></tr><tr><th scope="row">Dates, contributors &amp; maintenance</th><td>Pending review</td></tr><tr><th scope="row">Tests &amp; security assessment</th><td>Pending review</td></tr></tbody></table></div><h2 id="source">Source boundary</h2><p>A repository reference establishes a link supplied for the profile. It does not establish implementation quality, a license grant or any commercial outcome. See the <a href="/quant-research/editorial-policy/">editorial policy</a>.</p></article><aside class="sidebar"><h2>Project record</h2><nav aria-label="On this page"><a href="#overview">Overview</a><a href="#review">Review fields</a><a href="#source">Source boundary</a></nav><p class="small">No repository content, private code or confidential data is embedded on this page.</p></aside></div></div>
-</main>
-  <footer class="site-footer">
-    <div class="footer-top"><div><a class="footer-name" href="/quant-research/">Eshaan Kumar<span class="accent">.</span></a><p>Independent inquiry.<br>Research, software &amp; financial technology.</p></div><nav aria-label="Footer"><a href="/quant-research/biography/">Biography</a><a href="/quant-research/credentials/">Credentials</a><a href="/quant-research/timeline/">Timeline</a><a href="/quant-research/editorial-policy/">Sources &amp; editorial policy</a></nav><div class="footer-profiles"><span class="eyebrow">Elsewhere</span><a href="https://github.com/k23eshaan-art" rel="external noopener noreferrer">GitHub <span class="external-label">external</span></a><a href="https://www.linkedin.com/in/eshaankumar" rel="external noopener noreferrer">LinkedIn <span class="external-label">external</span></a><button class="text-button system-theme" type="button" hidden>Use system theme</button></div></div>
-    <div class="footer-bottom"><span>A personal research website. Source status accompanies each record.</span><a href="#main">Back to content</a></div>
-  </footer>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="header-inner">
+<a aria-label="Eshaan Kumar, home" class="wordmark" href="/quant-research/"><span aria-hidden="true" class="monogram">ek<span>.</span></span><span class="wordmark-name">Eshaan Kumar<span>Research &amp; software</span></span></a>
+<button aria-controls="site-nav" aria-expanded="false" class="menu-toggle" hidden="" type="button">Menu <span aria-hidden="true">+</span></button>
+<nav aria-label="Primary" class="main-nav" id="site-nav"><a href="/quant-research/biography/">Biography</a><a href="/quant-research/research/">Research</a><a href="/quant-research/publications/">Publications</a><a href="/quant-research/software/">Software</a><a href="/quant-research/credentials/">Credentials</a><a href="/quant-research/notes/">Notes</a></nav>
+<button aria-label="Switch color theme" aria-pressed="false" class="theme-toggle" hidden="" type="button"><svg aria-hidden="true" height="18" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" fill="none" r="7" stroke="currentColor" stroke-width="1.5"></circle><path d="M12 5a7 7 0 0 1 0 14Z" fill="currentColor"></path></svg><span class="theme-label">Theme</span></button>
+</div>
+</header>
+<main id="main" tabindex="-1"><div class="container"><header class="page-heading"><nav aria-label="Breadcrumb"><ol class="breadcrumbs"><li><a href="/quant-research/">Home</a></li><li><a href="/quant-research/software/">Software</a></li><li aria-current="page">PlainForth</li></ol></nav><span class="eyebrow">Software · Compiler &amp; interpreter</span><h1>PlainForth<span class="accent">.</span></h1><p class="lead">A small compiler and interpreter that lets plain English phrases and traditional Forth words share the same stack-based bytecode.</p></header><div class="hero-links"><a class="button" href="https://github.com/k23eshaan-art/plainforth" rel="external noopener noreferrer">View repository</a><a href="/quant-research/software/">Software directory</a></div><div class="page-body article-layout"><article class="prose"><h2 id="overview">English phrases, Forth semantics</h2><p>A small compiler and interpreter that lets plain English phrases and traditional Forth words share the same stack-based bytecode. Written in Python 3.9 or later, with no third-party runtime packages.</p><pre aria-label="PlainForth square example" tabindex="0"><code>define square
+    copy top multiply
+end definition
+
+7 square print top</code></pre><p>The example prints <strong>49</strong>. The same definition can be written as <code>: square dup * ;</code>. Both spellings compile to the same instructions.</p><dl class="project-facts"><div><dt>Language</dt><dd>Python</dd></div><div><dt>Runtime</dt><dd>Python 3.9+</dd></div><div><dt>License</dt><dd><a href="https://github.com/k23eshaan-art/plainforth/blob/0cfdf256218a3313e326370b75aa9ae988540f02b42ef7b0d735a30ba395d767/LICENSE" rel="external noopener noreferrer">GNU GPL version 3</a></dd></div></dl><h2 id="implementation">How it works</h2><p>A tokenizer resolves exact English phrases to Forth words. The compiler emits stack instructions, resolves calls to earlier definitions and patches conditional branches. An iterative virtual machine executes the bytecode.</p><p>Successful submissions commit the stack, dictionary and printed output together. Unknown words, stack underflow and division by zero leave the prior session state intact.</p><h2 id="run">Run it locally</h2><p>Download the source from the repository, then run the example or start an interactive session:</p><pre aria-label="Run PlainForth on Windows" tabindex="0"><code>py -3 plainforth.py examples\square.pf
+py -3 plainforth.py
+py -3 -m unittest -v</code></pre><p>On Linux or macOS, use <code>python3</code> and the path <code>examples/square.pf</code>. In the interactive prompt, use <code>:see square</code> to inspect a definition, <code>:cancel</code> to discard unfinished input, and <code>:quit</code> to exit.</p><h2 id="verification">Verification</h2><p>The six existing unit tests passed on 7 December 2026 against the inspected repository snapshot. They cover equivalent English and Forth definitions, nested branches and calls, rollback after errors, incomplete input, operand order, comments and malformed control flow. The example was separately run and printed 49.</p><h2 id="scope">Implementation scope</h2><p>This is an experimental Forth subset supporting signed integer arithmetic, named words, nested decisions and a multiline interpreter. Division truncates toward zero. Loops, memory words, native machine-code output and ANS Forth conformance are outside this version.</p><p><a href="https://github.com/k23eshaan-art/plainforth/tree/0cfdf256218a3313e326370b75aa9ae988540f02b42ef7b0d735a30ba395d767" rel="external noopener noreferrer">Inspected source snapshot</a> · <a href="https://github.com/k23eshaan-art/plainforth/blob/0cfdf256218a3313e326370b75aa9ae988540f02b42ef7b0d735a30ba395d767/test_plainforth.py" rel="external noopener noreferrer">Existing test suite</a></p></article><aside class="sidebar"><h2>PlainForth</h2><nav aria-label="Project sections"><a href="#overview">Overview and example</a><a href="#implementation">Implementation</a><a href="#run">Run locally</a><a href="#verification">Verification</a><a href="#scope">Scope</a></nav><a href="https://github.com/k23eshaan-art/plainforth" rel="external noopener noreferrer">Browse source on GitHub</a></aside></div></div></main>
+<footer class="site-footer">
+<div class="footer-top"><div><a class="footer-name" href="/quant-research/">Eshaan Kumar<span class="accent">.</span></a><p>Independent inquiry.<br/>Research, software &amp; financial technology.</p></div><nav aria-label="Footer"><a href="/quant-research/biography/">Biography</a><a href="/quant-research/credentials/">Credentials</a><a href="/quant-research/timeline/">Timeline</a><a href="/quant-research/editorial-policy/">Sources &amp; editorial policy</a></nav><div class="footer-profiles"><span class="eyebrow">Elsewhere</span><a href="https://github.com/k23eshaan-art" rel="external noopener noreferrer">GitHub <span class="external-label">external</span></a><a href="https://www.linkedin.com/in/eshaankumar" rel="external noopener noreferrer">LinkedIn <span class="external-label">external</span></a><button class="text-button system-theme" hidden="" type="button">Use system theme</button></div></div>
+<div class="footer-bottom"><span>A personal research website. Source status accompanies each record.</span><a href="#main">Back to content</a></div>
+</footer>
 </body>
 </html>
+

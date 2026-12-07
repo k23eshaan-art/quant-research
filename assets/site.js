@@ -52,3 +52,6 @@
     if (narrow.addEventListener) { narrow.addEventListener('change', closeMenu); }
   }
 }());
+
+
+(function () { 'use strict'; document.querySelectorAll('.print-page').forEach(function (button) { button.hidden = false; button.addEventListener('click', function () { window.print(); }); }); }());
