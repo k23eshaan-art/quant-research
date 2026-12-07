@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>A Backtest Validation Checklist — Technical Notes</title>
+  <meta name="description" content="An educational checklist covering temporal splits, simple baselines, transaction costs, reproducibility and uncertainty in backtest evaluation.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-hxpT6K062TO51NyhLCewSkjU977Vtje+w6IARO8qVSM='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="canonical" href="https://k23eshaan-art.github.io/quant-research/notes/validation-checklist/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Eshaan Kumar">
+  <meta property="og:title" content="A Backtest Validation Checklist — Technical Notes">
+  <meta property="og:description" content="An educational checklist covering temporal splits, simple baselines, transaction costs, reproducibility and uncertainty in backtest evaluation.">
+  <meta property="og:url" content="https://k23eshaan-art.github.io/quant-research/notes/validation-checklist/">
+  <meta property="og:image" content="https://k23eshaan-art.github.io/quant-research/assets/social-card.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Eshaan Kumar — Research, software and financial technology">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="A Backtest Validation Checklist — Technical Notes">
+  <meta name="twitter:description" content="An educational checklist covering temporal splits, simple baselines, transaction costs, reproducibility and uncertainty in backtest evaluation.">
+  <meta name="twitter:image" content="https://k23eshaan-art.github.io/quant-research/assets/social-card.png">
+  <meta name="theme-color" content="#f8faf9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101b22" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/quant-research/assets/favicon.svg" type="image/svg+xml">
+  <script src="/quant-research/assets/theme.js"></script>
+  <link rel="stylesheet" href="/quant-research/assets/styles.css">
+  <script src="/quant-research/assets/site.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://k23eshaan-art.github.io/quant-research/#person","name":"Eshaan Kumar","url":"https://k23eshaan-art.github.io/quant-research/","description":"Independent quantitative researcher, software developer and fintech co-founder.","jobTitle":["Independent quantitative researcher","Software developer","Fintech co-founder"],"sameAs":["https://github.com/k23eshaan-art","https://www.linkedin.com/in/eshaankumar"]},{"@type":"WebSite","@id":"https://k23eshaan-art.github.io/quant-research/#website","url":"https://k23eshaan-art.github.io/quant-research/","name":"Eshaan Kumar — Research & Software"},{"@type":"WebPage","@id":"https://k23eshaan-art.github.io/quant-research/notes/validation-checklist/#page","url":"https://k23eshaan-art.github.io/quant-research/notes/validation-checklist/","name":"A Backtest Validation Checklist — Technical Notes","description":"An educational checklist covering temporal splits, simple baselines, transaction costs, reproducibility and uncertainty in backtest evaluation.","inLanguage":"en","isPartOf":{"@id":"https://k23eshaan-art.github.io/quant-research/#website"}}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="/quant-research/" aria-label="Eshaan Kumar, home"><span class="monogram" aria-hidden="true">ek<span>.</span></span><span class="wordmark-name">Eshaan Kumar<span>Research &amp; software</span></span></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu <span aria-hidden="true">+</span></button>
+      <nav class="main-nav" id="site-nav" aria-label="Primary"><a href="/quant-research/biography/">Biography</a><a href="/quant-research/research/">Research</a><a href="/quant-research/publications/">Publications</a><a href="/quant-research/software/">Software</a><a href="/quant-research/notes/" class="section-current">Notes</a></nav>
+      <button class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 5a7 7 0 0 1 0 14Z" fill="currentColor"/></svg><span class="theme-label">Theme</span></button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"><div class="container"><header class="page-heading"><nav aria-label="Breadcrumb"><ol class="breadcrumbs"><li><a href="/quant-research/">Home</a></li><li><a href="/quant-research/notes/">Notes</a></li><li aria-current="page">A backtest validation checklist</li></ol></nav><span class="eyebrow">Methods notebook · Validation</span><h1>A backtest<br>validation checklist.</h1><p class="lead">A structured review of the assumptions behind a historical simulation, before interpreting its outcome.</p><div class="article-meta"><span>Site editorial note</span><span>Research &amp; simulation only</span><span>No strategy or results</span></div></header><div class="page-body article-layout"><article class="prose"><h2 id="time">Protect the time boundary</h2><p>Separate model development from evaluation. Fit transformations and choose parameters using information available within the development window. Keep evaluation observations outside those decisions.</p><p>Where walk-forward evaluation is appropriate, document the training window, evaluation window and refitting schedule. Preserve the chronology of the data and account for any overlapping target periods.</p><h2 id="baseline">Use a simple baseline</h2><p>Evaluate a more complex method against a clearly defined simple alternative under comparable data and cost assumptions. Separate predictive accuracy from the outcome of a simulated decision rule.</p><p>Record every material model-selection decision. Repeatedly choosing the best of many variants on the same evaluation sample weakens its independence.</p><h2 id="costs">Account for implementation costs</h2><p>Document spreads, commissions and slippage in consistent units. Define how prices and fills are simulated, and avoid counting the same cost twice.</p><pre aria-label="Conceptual cost accounting"><code>net simulated outcome = gross simulated outcome − modeled implementation costs</code></pre><p>This identity is a bookkeeping reminder, not a result. Cost assumptions and execution uncertainty can change an interpretation materially.</p><h2 id="reproduce">Preserve a reproducible record</h2><ul><li>Keep original datasets unchanged and use authorized working copies.</li><li>Record dataset versions, code versions, parameters and seeds.</li><li>Document missing data, timestamp conventions and transformations.</li><li>Retain failed experiments and negative findings.</li></ul><h2 id="limits">State what remains unknown</h2><p>Examine sensitivity across evaluation periods and regimes. Report uncertainty and structural breaks rather than treating a single historical sample as a guarantee.</p><div class="callout"><p><strong>Review boundary:</strong> a backtest is a historical simulation. This checklist does not validate a strategy, establish profitability or authorize live trading.</p></div></article><aside class="sidebar"><h2>In this note</h2><nav aria-label="On this page"><a href="#time">Time boundaries</a><a href="#baseline">Simple baselines</a><a href="#costs">Implementation costs</a><a href="#reproduce">Reproducibility</a><a href="#limits">Limits &amp; uncertainty</a></nav><a class="inline-link" href="/quant-research/notes/evidence-before-inference/">Related: evidence before inference</a></aside></div></div>
+</main>
+  <footer class="site-footer">
+    <div class="footer-top"><div><a class="footer-name" href="/quant-research/">Eshaan Kumar<span class="accent">.</span></a><p>Independent inquiry.<br>Research, software &amp; financial technology.</p></div><nav aria-label="Footer"><a href="/quant-research/biography/">Biography</a><a href="/quant-research/credentials/">Credentials</a><a href="/quant-research/timeline/">Timeline</a><a href="/quant-research/editorial-policy/">Sources &amp; editorial policy</a></nav><div class="footer-profiles"><span class="eyebrow">Elsewhere</span><a href="https://github.com/k23eshaan-art" rel="external noopener noreferrer">GitHub <span class="external-label">external</span></a><a href="https://www.linkedin.com/in/eshaankumar" rel="external noopener noreferrer">LinkedIn <span class="external-label">external</span></a><button class="text-button system-theme" type="button" hidden>Use system theme</button></div></div>
+    <div class="footer-bottom"><span>A personal research website. Source status accompanies each record.</span><a href="#main">Back to content</a></div>
+  </footer>
+</body>
+</html>

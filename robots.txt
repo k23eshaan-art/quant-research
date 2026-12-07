@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://k23eshaan-art.github.io/quant-research/sitemap.xml
