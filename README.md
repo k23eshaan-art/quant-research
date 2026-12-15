@@ -1,6 +1,6 @@
 # Quantitative research by Eshaan Kumar
 
-Fourteen working papers on FX quote quality, hedge estimation, defensive allocation, model validation, intraday reversal, options activity and market-data systems. The studies report historical simulations, mathematical attribution and controlled simulation experiments. Each paper describes the evidence available for its conclusions.
+Sixteen working papers on FX quote quality, hedge estimation, defensive allocation, model validation, intraday reversal, options activity and market-data systems. The studies report historical simulations, mathematical attribution and controlled simulation experiments. Each paper describes the evidence available for its conclusions.
 
 1. [How often do positive FX triangle margins survive quote-quality checks?](papers/fx-triangular-quote-audit.md)
 2. [When refitting a currency hedge creates apparent convergence](papers/rolling-fx-hedge.md)
@@ -16,3 +16,5 @@ Fourteen working papers on FX quote quality, hedge estimation, defensive allocat
 12. [What can 33 passing market-feed tests establish?](papers/feed-validation-boundaries.md)
 13. [How 575 threshold exceedances produced zero qualifying events](papers/fx-screening-zero-events.md)
 14. [How far apart are the last quotes in matching five-minute bars?](papers/matched-bars-quote-skew.md)
+15. [How often does volatility clustering trigger a false autocorrelation alarm?](papers/volatility-and-autocorrelation.md)
+16. [Can a relationship pass validation after its slope changes?](papers/refitting-and-slope-breaks.md)
