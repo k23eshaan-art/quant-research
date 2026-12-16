@@ -1,22 +1,22 @@
 /* System fonts and local assets only. Theme tokens are repeated for OS fallback. */
 :root {
   color-scheme: light;
-  --bg: #f8faf9; --surface: #ffffff; --ink: #142d31; --muted: #526369;
-  --line: #d8e1df; --accent: #216052; --soft: #edf3f0; --focus: #a54920;
+  --bg: #faf9f6; --surface: #ffffff; --ink: #132b42; --muted: #526369;
+  --line: #d8e1df; --accent: #a13e21; --soft: #f3eee7; --focus: #a54920;
   --serif: Georgia, 'Times New Roman', serif;
   --sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
   --mono: Consolas, 'Liberation Mono', monospace;
 }
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --bg: #101b22; --surface: #16262d; --ink: #edf3f0; --muted: #b0c0c1;
-  --line: #34474c; --accent: #9ed8c6; --soft: #1b3035; --focus: #f4ba8b;
+  --bg: #101b22; --surface: #16262d; --ink: #f3eee7; --muted: #b0c0c1;
+  --line: #34474c; --accent: #ffad87; --soft: #1b3035; --focus: #f4ba8b;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
     color-scheme: dark;
-    --bg: #101b22; --surface: #16262d; --ink: #edf3f0; --muted: #b0c0c1;
-    --line: #34474c; --accent: #9ed8c6; --soft: #1b3035; --focus: #f4ba8b;
+    --bg: #101b22; --surface: #16262d; --ink: #f3eee7; --muted: #b0c0c1;
+    --line: #34474c; --accent: #ffad87; --soft: #1b3035; --focus: #f4ba8b;
   }
 }
 *, *::before, *::after { box-sizing: border-box; }
@@ -276,3 +276,39 @@ pre:focus-visible { outline:3px solid var(--focus); outline-offset:4px; }
   pre { white-space:pre-wrap; }
   .paper-text tr { break-inside:avoid; }
 }
+
+/* Portfolio */
+.intro,.studio{display:grid;grid-template-columns:1.12fr 1fr;gap:5%;align-items:center}
+.intro{padding:clamp(4rem,7vw,7rem) 0}
+.intro h1{font-size:clamp(3rem,6.7vw,5.9rem);letter-spacing:-.063em;line-height:1.06}
+.folio{font:600 .76rem/1.6 var(--mono);letter-spacing:.09em;color:var(--accent);text-transform:uppercase}
+.deck{font:clamp(1.4rem,2.1vw,1.92rem)/1.35 var(--serif);letter-spacing:-.018em;max-width:34ch}
+.byline,.study p,.studio p:not(.folio){color:var(--muted);max-width:52ch}
+.links-ek,.ek-heading{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap;font-size:.96rem;font-weight:600}
+.links-ek{margin-top:1.8rem}
+.plate svg{display:block;width:100%}
+.chapter{padding:clamp(3rem,5vw,5rem) 0;border-top:1px solid var(--line)}
+.ek-heading{justify-content:space-between;margin-bottom:2rem}
+.ek-heading h2,.study p,.roles p:last-child{margin:0}
+.study{display:grid;grid-template-columns:27% 1fr auto;gap:1.6rem;text-decoration:none;color:var(--ink);border-top:1px solid var(--line);padding:2rem 0;transition:background .18s}
+.study:hover{background:var(--soft)}
+.study h3,.roles h3{margin:0 0 .5rem}
+.study p{max-width:65ch}
+.study>span:last-child{font-size:1.6rem;color:var(--accent)}
+.stack{background:#11293e;color:white;padding:clamp(1.6rem,4vw,3.5rem)}
+.stack .folio,.stack code span{color:#ffc19e}
+.stack pre{font:1.38rem/1.8 var(--mono);background:none;color:white;padding:0;border:none}
+.stack code{background:none;color:inherit;font:inherit;padding:0}
+.studio{align-items:start}
+.roles h3:not(:first-child){border-top:1px solid var(--line);padding-top:1.4rem}
+@media(max-width:54rem){
+.intro,.studio{grid-template-columns:1fr;gap:2rem}
+.plate{width:min(100%,30rem);margin:auto}
+.intro{padding:3rem 0 1.5rem}
+.intro h1{font-size:clamp(2.6rem,12vw,5rem)}
+.study{grid-template-columns:1fr auto;gap:.75rem}
+.study div{grid-column:1/-1}
+.study>span:last-child{grid-area:1/2;line-height:1}
+.links-ek{gap:1rem}
+}
+@media print{.plate{display:none}.intro,.studio{display:block}.chapter,.intro{padding:1rem 0}.study,.stack{break-inside:avoid}.stack,.stack code span,.stack .folio{background:white;color:black}}
