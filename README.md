@@ -1,38 +1,68 @@
-# Quantitative research by Eshaan Kumar
+# Market microstructure and quantitative research
 
-Twenty-two working papers on FX quote quality, hedge estimation, defensive allocation, model validation, intraday reversal, options activity, market-data systems and arithmetic optimization. The studies report historical simulations, mathematical attribution and controlled simulation experiments. Each paper describes the evidence available for its conclusions.
+**Eshaan Kumar** · [Research portfolio](https://k23eshaan-art.github.io/quant-research/) · [Kaggle](https://www.kaggle.com/eshaan23) · [Algorithm experiments](https://github.com/k23eshaan-art/General-Research) · [PlainForth VM](https://github.com/k23eshaan-art/PLAINFORTH-v2.0)
 
-1. [How often do positive FX triangle margins survive quote-quality checks?](papers/fx-triangular-quote-audit.md)
-2. [When refitting a currency hedge creates apparent convergence](papers/rolling-fx-hedge.md)
-3. [The return and drawdown of defensive ETF momentum](papers/defensive-etf-momentum.md)
-4. [A persistence filter that passes independent random walks](papers/hurst-filter-null-test.md)
-5. [Forecast accuracy and abstention in an EUR/USD trading model](papers/eurusd-model-abstention.md)
-6. [An opening reversal that failed to replicate in USTEC](papers/ustec-opening-reversal.md)
-7. [Does SPX options activity improve a US100 trading model?](papers/spx-options-activity-us100.md)
-8. [How long is a 43,200-bar evaluation?](papers/propauto-evaluation-clock.md)
-9. [When does a positive lower confidence bound occur under zero expectancy?](papers/quantum-block-bootstrap-coverage.md)
-10. [Does the strongest FX cointegration result survive validation?](papers/fx-cointegration-rank-stability.md)
-11. [When 95% coverage coexists with worse FX point forecasts](papers/fx-interval-coverage-and-point-error.md)
-12. [What can 33 passing market-feed tests establish?](papers/feed-validation-boundaries.md)
-13. [How 575 threshold exceedances produced zero qualifying events](papers/fx-screening-zero-events.md)
-14. [How far apart are the last quotes in matching five-minute bars?](papers/matched-bars-quote-skew.md)
-15. [How often does volatility clustering trigger a false autocorrelation alarm?](papers/volatility-and-autocorrelation.md)
-16. [Can a relationship pass validation after its slope changes?](papers/refitting-and-slope-breaks.md)
-17. [Three fits agree. What does that tell us about FX regimes?](papers/regime-label-stability.md)
-18. [Which price was available, and which price could you trade?](papers/quote-replay-and-execution.md)
-19. [Can a better arithmetic shortcut on small puzzles survive a stronger baseline?](papers/arithmetic-helper-selection.md)
-20. [How precisely can we estimate a long half-life?](papers/half-life-estimation-error.md)
-21. [Why did GARCH persistence look more precise than either coefficient?](papers/garch-offsetting-errors.md)
-22. [Does the FX spread close more slowly, or did the sample change?](papers/same-origins-different-horizons.md)
+I study what a trading system could observe at decision time, what price it could execute against, and whether a signal survives a change in assumptions. This collection includes **22 working papers** and **three runnable Python notebooks**.
 
-## Reproduce the market-data experiments
+## Start with the evidence
 
-These three public Kaggle notebooks generate synthetic inputs locally. Run the cells in order with Python, NumPy, pandas and Matplotlib. The [companion paper](papers/quote-replay-and-execution.md) gives the expected results, assumptions and links to the original Kaggle versions.
+| Question | Finding | Evidence |
+| --- | --- | --- |
+| [Did the FX triangle show a tradable discrepancy?](papers/fx-triangular-quote-audit.md) | Of 103 positive directional observations, 97 included a zero-width spread on at least one leg. Six survived the positive-spread check. | Eight sampled hours on one demo feed. No three-leg fills observed. |
+| [What happens when a quote is delayed?](papers/quote-replay-and-execution.md) | With the same observed quotes and zero order delay, moving the latency from venue to feed changed the simulated mean from +1.110 to −2.500 ticks per pair. | Controlled simulation over 40 paths. [Run the experiment](notebooks/same-quotes-different-fills-a-latency-experiment.ipynb). |
+| [Did the currency spread actually converge?](papers/rolling-fx-hedge.md) | Freezing the hedge at entry reduced apparent two-hour convergence from 7.861 to 0.596 basis points on the same 80 starts. | Retrospective attribution on training data. |
+| [Did options activity add predictive value?](papers/spx-options-activity-us100.md) | One of 15 periods contributed more than the entire simulated improvement. Across the other 14 the augmented model trailed by 87.54 points. | Historical development study. Both models lost after modeled costs. |
 
-| Notebook | Question |
-| --- | --- |
-| [Delayed quote replay](notebooks/which-quote-was-available-replaying-delayed-data.ipynb) | Can the most recent delivery contain older information? |
-| [Bid–ask bounce](notebooks/predictable-prints-the-bid-ask-bounce.ipynb) | How much does the fill assumption change a simulated result? |
-| [Latency experiment](notebooks/same-quotes-different-fills-a-latency-experiment.ipynb) | Can identical observed quotes imply different execution prices? |
+## Run the market-data experiments
 
-The December 21 additions were prepared with AI assistance. The FX note reanalyzes archived aggregate estimates. The arithmetic study reports bounded experiments and credits the public baseline. These are working papers without peer review.
+Open any notebook on GitHub to inspect its logic or use the Kaggle links to run it in a browser. For a local run, open the notebook in Jupyter with NumPy, pandas and Matplotlib installed. Run the cells in order in a fresh kernel. Each notebook can generate its own synthetic data offline.
+
+| Notebook | Check your output | Hosted version |
+| --- | --- | --- |
+| [Delayed quote replay](notebooks/which-quote-was-available-replaying-delayed-data.ipynb) | The last delivery was stale at 19.61% of 130,997 decisions. | [Kaggle](https://www.kaggle.com/code/eshaan23/which-quote-was-available-replaying-delayed-data) |
+| [Bid–ask bounce](notebooks/predictable-prints-the-bid-ask-bounce.ipynb) | Mean ticks per pair fell from +0.9966 at the prints to −1.9981 crossing the spread. | [Kaggle](https://www.kaggle.com/code/eshaan23/predictable-prints-the-bid-ask-bounce) |
+| [Venue versus feed latency](notebooks/same-quotes-different-fills-a-latency-experiment.ipynb) | The slow-venue model's expected margin first became nonpositive at 3 ms of order delay. | [Kaggle](https://www.kaggle.com/code/eshaan23/same-quotes-different-fills-a-latency-experiment) |
+
+## Working papers by topic
+
+The numbers preserve the original publication order. Some papers revisit the same sample to answer different questions.
+
+### Market data, execution and systems
+
+- **01** · [How often do positive FX triangle margins survive quote-quality checks?](papers/fx-triangular-quote-audit.md)
+- **12** · [What can 33 passing market-feed tests establish?](papers/feed-validation-boundaries.md)
+- **14** · [How far apart are the last quotes in matching five-minute bars?](papers/matched-bars-quote-skew.md)
+- **18** · [Which price was available, and which price could you trade?](papers/quote-replay-and-execution.md)
+
+### FX, statistical arbitrage and time series
+
+- **02** · [When refitting a currency hedge creates apparent convergence](papers/rolling-fx-hedge.md)
+- **04** · [A persistence filter that passes independent random walks](papers/hurst-filter-null-test.md)
+- **10** · [Does the strongest FX cointegration result survive validation?](papers/fx-cointegration-rank-stability.md)
+- **11** · [When 95% coverage coexists with worse FX point forecasts](papers/fx-interval-coverage-and-point-error.md)
+- **13** · [How 575 threshold exceedances produced zero qualifying events](papers/fx-screening-zero-events.md)
+- **17** · [Three fits agree. What does that tell us about FX regimes?](papers/regime-label-stability.md)
+- **20** · [How precisely can we estimate a long half-life?](papers/half-life-estimation-error.md)
+- **21** · [Why did GARCH persistence look more precise than either coefficient?](papers/garch-offsetting-errors.md)
+- **22** · [Does the FX spread close more slowly, or did the sample change?](papers/same-origins-different-horizons.md)
+
+### Strategy evaluation and robustness
+
+- **03** · [The return and drawdown of defensive ETF momentum](papers/defensive-etf-momentum.md)
+- **05** · [Forecast accuracy and abstention in an EUR/USD trading model](papers/eurusd-model-abstention.md)
+- **06** · [An opening reversal that failed to replicate in USTEC](papers/ustec-opening-reversal.md)
+- **07** · [Does SPX options activity improve a US100 trading model?](papers/spx-options-activity-us100.md)
+- **08** · [How long is a 43,200-bar evaluation?](papers/propauto-evaluation-clock.md)
+- **09** · [When does a positive lower confidence bound occur under zero expectancy?](papers/quantum-block-bootstrap-coverage.md)
+- **15** · [How often does volatility clustering trigger a false autocorrelation alarm?](papers/volatility-and-autocorrelation.md)
+- **16** · [Can a relationship pass validation after its slope changes?](papers/refitting-and-slope-breaks.md)
+
+### Combinatorial optimization
+
+- **19** · [Can a better arithmetic shortcut on small puzzles survive a stronger baseline?](papers/arithmetic-helper-selection.md)
+
+## Research boundaries
+
+These are working papers without peer review. Historical studies describe their samples and limitations. Some use archived aggregates that cannot be regenerated from the public files. The synthetic notebooks are reproducible demonstrations. No live execution performance is claimed.
+
+The December 21 additions were prepared with AI assistance. The FX regime note reanalyzes archived aggregate estimates. The arithmetic study reports bounded experiments and credits the public baseline. Later papers describe their own methods and assistance.
