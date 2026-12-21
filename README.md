@@ -2,7 +2,7 @@
 
 **Eshaan Kumar** · [Research portfolio](https://k23eshaan-art.github.io/quant-research/) · [Kaggle](https://www.kaggle.com/eshaan23) · [Algorithm experiments](https://github.com/k23eshaan-art/General-Research) · [PlainForth VM](https://github.com/k23eshaan-art/PLAINFORTH-v2.0)
 
-I study what a trading system could observe at decision time, what price it could execute against, and whether a signal survives a change in assumptions. This collection includes **22 working papers** and **three runnable Python notebooks**.
+I study what a trading system could observe at decision time, what price it could execute against, and whether a signal survives a change in assumptions. This collection includes **23 working papers** and **three runnable Python notebooks**.
 
 ## Start with the evidence
 
@@ -43,6 +43,7 @@ The numbers preserve the original publication order. Some papers revisit the sam
 - **13** · [How 575 threshold exceedances produced zero qualifying events](papers/fx-screening-zero-events.md)
 - **17** · [Three fits agree. What does that tell us about FX regimes?](papers/regime-label-stability.md)
 - **20** · [How precisely can we estimate a long half-life?](papers/half-life-estimation-error.md)
+- **23** · [When does knowing the mean improve half-life estimates?](papers/half-life-mean-sensitivity.md) · [Run the paired simulation](experiments/compare_means.py)
 - **21** · [Why did GARCH persistence look more precise than either coefficient?](papers/garch-offsetting-errors.md)
 - **22** · [Does the FX spread close more slowly, or did the sample change?](papers/same-origins-different-horizons.md)
 
