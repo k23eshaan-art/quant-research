@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="light dark" name="color-scheme"/>
+<title>Time series experiments on Kaggle — Eshaan Kumar</title>
+<meta content="Four synthetic datasets and eight Python notebooks on financial time series, market microstructure and statistical testing." name="description"/>
+<meta content="index, follow" name="robots"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<meta content="default-src 'none'; script-src 'self' 'sha256-f1KEVdM40L1jpy4HeJdaJk/3SdGq9YCiXjlghaBnhfM='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
+<link href="https://k23eshaan-art.github.io/quant-research/labs/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Eshaan Kumar" property="og:site_name"/>
+<meta content="Time series experiments on Kaggle — Eshaan Kumar" property="og:title"/>
+<meta content="Four synthetic datasets and eight Python notebooks on financial time series, market microstructure and statistical testing." property="og:description"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/labs/" property="og:url"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/assets/social-card.png" property="og:image"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Eshaan Kumar — Research, software and financial technology" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Time series experiments on Kaggle — Eshaan Kumar" name="twitter:title"/>
+<meta content="Four synthetic datasets and eight Python notebooks on financial time series, market microstructure and statistical testing." name="twitter:description"/>
+<meta content="https://k23eshaan-art.github.io/quant-research/assets/social-card.png" name="twitter:image"/>
+<meta content="#f8faf9" media="(prefers-color-scheme: light)" name="theme-color"/>
+<meta content="#101b22" media="(prefers-color-scheme: dark)" name="theme-color"/>
+<link href="/quant-research/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<script src="/quant-research/assets/theme.js"></script>
+<link href="/quant-research/assets/styles.css" rel="stylesheet"/>
+<script defer="" src="/quant-research/assets/site.js"></script>
+
+<link rel="stylesheet" href="/quant-research/assets/labs.css"/>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="header-inner">
+<a aria-label="Eshaan Kumar, home" class="wordmark" href="/quant-research/"><span aria-hidden="true" class="monogram">ek<span>.</span></span><span class="wordmark-name">Eshaan Kumar<span>Research &amp; software</span></span></a>
+<button aria-controls="site-nav" aria-expanded="false" class="menu-toggle" hidden="" type="button">Menu <span aria-hidden="true">+</span></button>
+<nav aria-label="Primary" class="main-nav" id="site-nav"><a href="/quant-research/biography/">Biography</a><a href="/quant-research/research/">Research</a><a href="/quant-research/publications/">Publications</a><a href="/quant-research/software/">Software</a><a href="/quant-research/credentials/">Credentials</a><a href="/quant-research/notes/">Notes</a></nav>
+<button aria-label="Switch color theme" aria-pressed="false" class="theme-toggle" hidden="" type="button"><svg aria-hidden="true" height="18" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" fill="none" r="7" stroke="currentColor" stroke-width="1.5"></circle><path d="M12 5a7 7 0 0 1 0 14Z" fill="currentColor"></path></svg><span class="theme-label">Theme</span></button>
+</div>
+</header>
+<main id="main" tabindex="-1"><div class="container"><header class="page-heading"><nav aria-label="Breadcrumb"><ol class="breadcrumbs"><li><a href="/quant-research/">Home</a></li><li><a href="/quant-research/research/">Research</a></li><li aria-current="page">Experiments</li></ol></nav><span class="eyebrow">Kaggle experiments</span><h1>Time series<br/>under the microscope</h1><p class="lead">Four synthetic datasets and eight Python notebooks. Each experiment starts with a known answer, then changes one assumption to see what the analysis misses.</p><nav class="topic-links" aria-label="Experiment topics"><a href="#market-ticks">Market ticks</a><a href="#mean-reversion">Mean reversion</a><a href="#pairs-trading">Pairs trading</a><a href="#volatility">Volatility</a></nav></header>
+<section id="market-ticks" class="labrow"><div><img src="/quant-research/assets/labs/d0.png" width="560" height="280" alt="" loading="eager"/><p class="folio">01 &nbsp; / &nbsp; 131,072 trades</p><h2>Market ticks</h2><p>A trade has two clocks. The exchange records when it happened, and an observer records when the message arrived. Replay both clocks to see why the last arrival can be stale.</p><a href="https://www.kaggle.com/datasets/eshaan23/synthetic-market-ticks-event-and-receipt-times">Open the market ticks dataset ↗</a></div><div><h3 class="folio">Python notebooks</h3><article><h3><a href="https://www.kaggle.com/code/eshaan23/which-quote-was-available-replaying-delayed-data">Which quote was available? ↗</a></h3><p>In the simulation, 19.61% of decisions used a stale packet under the last-arrival rule.</p></article><article><h3><a href="https://www.kaggle.com/code/eshaan23/predictable-prints-the-bid-ask-bounce">Why predictable prints can lose money ↗</a></h3><p>The bid–ask bounce creates reversals even when the midpoint has almost no serial correlation.</p></article><article><h3><a href="https://www.kaggle.com/code/eshaan23/same-quotes-different-fills-a-latency-experiment">Same quotes, different fills ↗</a></h3><p>A separate simulation holds the observed quotes fixed and changes where the delay occurs.</p></article></div></section>
+<section id="mean-reversion" class="labrow"><div><img src="/quant-research/assets/labs/d1.png" width="560" height="280" alt="" loading="lazy"/><p class="folio">02 &nbsp; / &nbsp; 24,000 estimates</p><h2>Mean reversion</h2><p>How much history do you need to estimate how long a shock lasts? Compare three estimators on the same simulated paths, including the fits that fail.</p><a href="https://www.kaggle.com/datasets/eshaan23/mean-reversion-half-life-estimation-lab">Open the mean reversion dataset ↗</a></div><div><h3 class="folio">Python notebooks</h3><article><h3><a href="https://www.kaggle.com/code/eshaan23/how-much-history-does-mean-reversion-need">How much history does mean reversion need? ↗</a></h3><p>With a true half-life of 500 steps and 4,096 transitions, 40.8% of fits failed or missed by over 50%.</p></article><article><h3><a href="https://www.kaggle.com/code/eshaan23/when-a-wrong-mean-beats-a-fitted-intercept">When a wrong mean beats a fitted intercept ↗</a></h3><p>A displaced anchor helped in short samples and hurt in longer ones.</p></article></div></section>
+<section id="pairs-trading" class="labrow"><div><img src="/quant-research/assets/labs/d2.png" width="560" height="280" alt="" loading="lazy"/><p class="folio">03 &nbsp; / &nbsp; 48,000 minutes</p><h2>Pairs trading</h2><p>Measure what happens to a price gap over 400 simulated sessions. Hold entry times fixed to separate the effect of waiting from the effect of who remains in the sample.</p><a href="https://www.kaggle.com/datasets/eshaan23/pairs-trading-lab-spreads-costs-and-session-ends">Open the pairs trading dataset ↗</a></div><div><h3 class="folio">Python notebooks</h3><article><h3><a href="https://www.kaggle.com/code/eshaan23/the-hidden-sample-change-in-horizon-charts">The hidden sample change in horizon charts ↗</a></h3><p>At five minutes, changing which starts qualified shifted measured convergence by 0.245 basis points.</p></article><article><h3><a href="https://www.kaggle.com/code/eshaan23/does-spread-convergence-pay-for-both-legs">Does convergence pay for both legs? ↗</a></h3><p>A mean gain of 0.852 basis points became a loss of 0.491 after simulated costs.</p></article></div></section>
+<section id="volatility" class="labrow"><div><img src="/quant-research/assets/labs/d3.png" width="560" height="280" alt="" loading="lazy"/><p class="folio">04 &nbsp; / &nbsp; 750,000 observations</p><h2>Volatility</h2><p>How often does a test find dependence when only the noise level changes? Compare two null models with a third series that has genuine serial dependence.</p><a href="https://www.kaggle.com/datasets/eshaan23/volatility-clustering-and-false-alarms-benchmark">Open the volatility dataset ↗</a></div><div><h3 class="folio">Python notebooks</h3><article><h3><a href="https://www.kaggle.com/code/eshaan23/when-volatility-tricks-an-autocorrelation-test">When volatility tricks an autocorrelation test ↗</a></h3><p>The same test rejected 5% of white-noise samples and 31.4% of clustered samples with zero conditional mean.</p></article></div></section>
+<section class="chapter"><h2>Reproduce the results</h2><p>Open a notebook on Kaggle to inspect the calculations. To change the simulation, download the dataset and run <code>generate.py</code> in a fresh directory. The latency experiment generates its own tape. These examples use synthetic observations and illustrate measurement errors. They do not establish live trading performance.</p><p>Datasets by Eshaan Kumar, released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The experiments were developed with AI assistance.</p><a href="https://www.kaggle.com/eshaan23">Kaggle profile ↗</a></section></div></main>
+<footer class="site-footer">
+<div class="footer-top"><div><a class="footer-name" href="/quant-research/">Eshaan Kumar<span class="accent">.</span></a><p>Independent inquiry.<br/>Research, software &amp; financial technology.</p></div><nav aria-label="Footer"><a href="/quant-research/biography/">Biography</a><a href="/quant-research/credentials/">Credentials</a><a href="/quant-research/timeline/">Timeline</a><a href="/quant-research/editorial-policy/">Sources &amp; editorial policy</a></nav><div class="footer-profiles"><span class="eyebrow">Elsewhere</span><a href="https://github.com/k23eshaan-art" rel="external noopener noreferrer">GitHub <span class="external-label">external</span></a><a href="https://www.linkedin.com/in/eshaankumar" rel="external noopener noreferrer">LinkedIn <span class="external-label">external</span></a><button class="text-button system-theme" hidden="" type="button">Use system theme</button></div></div>
+<div class="footer-bottom"><span>A personal research website. Source status accompanies each record.</span><a href="#main">Back to content</a></div>
+</footer>
+</body>
+</html>
+
