@@ -58,6 +58,8 @@ The numbers preserve the original publication order. Some papers revisit the sam
 - **15** · [How often does volatility clustering trigger a false autocorrelation alarm?](papers/volatility-and-autocorrelation.md)
 - **16** · [Can a relationship pass validation after its slope changes?](papers/refitting-and-slope-breaks.md)
 
+- **24** · [When sparse test families make circular block bootstrap bands unbounded](experiments/sparse-block-bootstrap/sparse-block-bootstrap-bands.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25674921)
+
 ### Combinatorial optimization
 
 - **19** · [Can a better arithmetic shortcut on small puzzles survive a stronger baseline?](papers/arithmetic-helper-selection.md)
@@ -67,3 +69,5 @@ The numbers preserve the original publication order. Some papers revisit the sam
 These are working papers without peer review. Historical studies describe their samples and limitations. Some use archived aggregates that cannot be regenerated from the public files. The synthetic notebooks are reproducible demonstrations. No live execution performance is claimed.
 
 The December 21 additions were prepared with AI assistance. The FX regime note reanalyzes archived aggregate estimates. The arithmetic study reports bounded experiments and credits the public baseline. Later papers describe their own methods and assistance.
+
+The sparse block bootstrap study extends a question from an archived audit using new synthetic examples. Codex assisted with the experiment design, code, numerical checks, and drafting.
