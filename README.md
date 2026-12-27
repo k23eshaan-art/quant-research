@@ -60,6 +60,8 @@ The numbers preserve the original publication order. Some papers revisit the sam
 
 - **24** · [When sparse test families make circular block bootstrap bands unbounded](experiments/sparse-block-bootstrap/sparse-block-bootstrap-bands.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25674921)
 
+- **25** · [Identical endpoints, different barrier risk](experiments/endpoint-barrier-risk/identical-endpoints-different-barrier-risk.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25685223)
+
 ### Combinatorial optimization
 
 - **19** · [Can a better arithmetic shortcut on small puzzles survive a stronger baseline?](papers/arithmetic-helper-selection.md)
