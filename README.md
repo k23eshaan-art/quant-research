@@ -4,6 +4,8 @@
 
 I study what a trading system could observe at decision time, what price it could execute against, and whether a signal survives a change in assumptions. This collection includes **25 working papers and research notes** and **three runnable Python notebooks**.
 
+**[Explore the research notebook →](https://k23eshaan-art.github.io/quant-research/explore/)** Search 25 studies by title or topic, explore the software projects and change the fluctuation scale in an interactive barrier-crossing chart.
+
 ## Reproduce a result
 
 | Study | What to check | Code | Archive |
