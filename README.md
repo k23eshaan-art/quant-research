@@ -2,9 +2,19 @@
 
 **Eshaan Kumar** · [Research portfolio](https://k23eshaan-art.github.io/quant-research/) · [Kaggle](https://www.kaggle.com/eshaan23) · [Algorithm experiments](https://github.com/k23eshaan-art/General-Research) · [PlainForth VM](https://github.com/k23eshaan-art/PLAINFORTH-v2.0)
 
-I study what a trading system could observe at decision time, what price it could execute against, and whether a signal survives a change in assumptions. This collection includes **23 working papers** and **three runnable Python notebooks**.
+I study what a trading system could observe at decision time, what price it could execute against, and whether a signal survives a change in assumptions. This collection includes **25 working papers and research notes** and **three runnable Python notebooks**.
 
-## Start with the evidence
+## Reproduce a result
+
+| Study | What to check | Code | Archive |
+| --- | --- | --- | --- |
+| [Execution latency](papers/quote-replay-and-execution.md) | Keep the displayed quotes fixed and move the delay from venue to feed. | [Notebook](notebooks/same-quotes-different-fills-a-latency-experiment.ipynb) | [Zenodo](https://doi.org/10.5281/zenodo.25674733) |
+| [Sparse block bootstrap](experiments/sparse-block-bootstrap/sparse-block-bootstrap-bands.md) | Keep the number of active days fixed and change their spacing. | [Python](experiments/sparse-block-bootstrap/sparse_block_bootstrap.py) | [Zenodo](https://doi.org/10.5281/zenodo.25674921) |
+| [Barrier crossing](experiments/endpoint-barrier-risk/identical-endpoints-different-barrier-risk.md) | Compare sampled hits with the exact crossing probability for a Brownian bridge. | [Python](experiments/endpoint-barrier-risk/endpoint_barrier.py) | [Zenodo](https://doi.org/10.5281/zenodo.25685223) |
+
+These three studies use synthetic data. Each paper describes the setup and the limits of the result. The Zenodo links identify archived versions for citation.
+
+## Selected findings
 
 | Question | Finding | Evidence |
 | --- | --- | --- |
@@ -57,8 +67,9 @@ The numbers preserve the original publication order. Some papers revisit the sam
 - **09** · [When does a positive lower confidence bound occur under zero expectancy?](papers/quantum-block-bootstrap-coverage.md)
 - **15** · [How often does volatility clustering trigger a false autocorrelation alarm?](papers/volatility-and-autocorrelation.md)
 - **16** · [Can a relationship pass validation after its slope changes?](papers/refitting-and-slope-breaks.md)
-
 - **24** · [When sparse test families make circular block bootstrap bands unbounded](experiments/sparse-block-bootstrap/sparse-block-bootstrap-bands.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25674921)
+
+### Stochastic simulation
 
 - **25** · [Identical endpoints, different barrier risk](experiments/endpoint-barrier-risk/identical-endpoints-different-barrier-risk.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25685223)
 
