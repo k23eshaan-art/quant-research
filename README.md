@@ -1,6 +1,6 @@
 # Market microstructure and quantitative research
 
-**Eshaan Kumar** · [Research portfolio](https://k23eshaan-art.github.io/quant-research/) · [Kaggle](https://www.kaggle.com/eshaan23) · [Algorithm experiments](https://github.com/k23eshaan-art/General-Research) · [PlainForth VM](https://github.com/k23eshaan-art/PLAINFORTH-v2.0)
+**Eshaan Kumar** · [ORCID](https://orcid.org/0009-0005-5949-4310) · [Research portfolio](https://k23eshaan-art.github.io/quant-research/) · [Kaggle](https://www.kaggle.com/eshaan23) · [Algorithm experiments](https://github.com/k23eshaan-art/General-Research) · [PlainForth VM](https://github.com/k23eshaan-art/PLAINFORTH-v2.0)
 
 I study what a trading system could observe at decision time, what price it could execute against, and whether a signal survives a change in assumptions. This collection includes **25 working papers and research notes** and **three runnable Python notebooks**.
 
